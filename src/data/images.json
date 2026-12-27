@@ -1,0 +1,3350 @@
+{
+  "Abraxas_Dragon": {
+    "thumb": "dragons/Abraxas_Dragon.webp"
+  },
+  "Abyss_Dragon": {
+    "thumb": "dragons/Abyss_Dragon.webp"
+  },
+  "Achu_Dragon": {
+    "thumb": "dragons/Achu_Dragon.webp",
+    "large": "dragons/Achu_Dragon_large.webp"
+  },
+  "Acid_Dragon": {
+    "thumb": "dragons/Acid_Dragon.webp"
+  },
+  "Agran_Dragon": {
+    "thumb": "dragons/Agran_Dragon.webp"
+  },
+  "Ahoy_Dragon": {
+    "thumb": "dragons/Ahoy_Dragon.webp"
+  },
+  "Air_Dragon": {
+    "thumb": "dragons/Air_Dragon.webp"
+  },
+  "Air_Rift_Dragon": {
+    "thumb": "dragons/Air_Rift_Dragon.webp"
+  },
+  "Aisa_Dragon": {
+    "thumb": "dragons/Aisa_Dragon.webp",
+    "large": "dragons/Aisa_Dragon_large.webp"
+  },
+  "Alayzem_Dragon": {
+    "thumb": "dragons/Alayzem_Dragon.webp",
+    "large": "dragons/Alayzem_Dragon_large.webp"
+  },
+  "Alchemy_Dragon": {
+    "thumb": "dragons/Alchemy_Dragon.webp",
+    "large": "dragons/Alchemy_Dragon_large.webp"
+  },
+  "Alffa_Dragon": {
+    "thumb": "dragons/Alffa_Dragon.webp",
+    "large": "dragons/Alffa_Dragon_large.webp"
+  },
+  "Alpenglow_Dragon": {
+    "thumb": "dragons/Alpenglow_Dragon.webp",
+    "large": "dragons/Alpenglow_Dragon_large.webp"
+  },
+  "Alrune_Dragon": {
+    "thumb": "dragons/Alrune_Dragon.webp",
+    "large": "dragons/Alrune_Dragon_large.webp"
+  },
+  "Alure_Dragon": {
+    "thumb": "dragons/Alure_Dragon.webp",
+    "large": "dragons/Alure_Dragon_large.webp"
+  },
+  "Amalgamate_Dragon": {
+    "thumb": "dragons/Amalgamate_Dragon.webp"
+  },
+  "Amaryllis_Dragon": {
+    "thumb": "dragons/Amaryllis_Dragon.webp",
+    "large": "dragons/Amaryllis_Dragon_large.webp"
+  },
+  "Amber_Dragon": {
+    "thumb": "dragons/Amber_Dragon.webp"
+  },
+  "Ambrosia_Dragon": {
+    "thumb": "dragons/Ambrosia_Dragon.webp",
+    "large": "dragons/Ambrosia_Dragon_large.webp"
+  },
+  "Amethyst_Dragon": {
+    "thumb": "dragons/Amethyst_Dragon.webp"
+  },
+  "Ancestor_Dragon": {
+    "thumb": "dragons/Ancestor_Dragon.webp"
+  },
+  "Andromedan_Dragon": {
+    "thumb": "dragons/Andromedan_Dragon.webp"
+  },
+  "Angler_Dragon": {
+    "thumb": "dragons/Angler_Dragon.webp"
+  },
+  "Antarian_Dragon": {
+    "thumb": "dragons/Antarian_Dragon.webp"
+  },
+  "Antumbra_Dragon": {
+    "thumb": "dragons/Antumbra_Dragon.webp"
+  },
+  "Aperture_Dragon": {
+    "thumb": "dragons/Aperture_Dragon.webp",
+    "large": "dragons/Aperture_Dragon_large.webp"
+  },
+  "Apex_Dragon": {
+    "thumb": "dragons/Apex_Dragon.webp"
+  },
+  "Apocalypse_Dragon": {
+    "thumb": "dragons/Apocalypse_Dragon.webp"
+  },
+  "Aquacorn_Dragon": {
+    "thumb": "dragons/Aquacorn_Dragon.webp"
+  },
+  "Aquadruple_Leap_Year_Dragon": {
+    "thumb": "dragons/Aquadruple_Leap_Year_Dragon.webp",
+    "large": "dragons/Aquadruple_Leap_Year_Dragon_large.webp"
+  },
+  "Aquamarine_Dragon": {
+    "thumb": "dragons/Aquamarine_Dragon.webp",
+    "large": "dragons/Aquamarine_Dragon_large.webp"
+  },
+  "Aquarian_Dragon": {
+    "thumb": "dragons/Aquarian_Dragon.webp"
+  },
+  "Aquatech_Dragon": {
+    "thumb": "dragons/Aquatech_Dragon.webp",
+    "large": "dragons/Aquatech_Dragon_large.webp"
+  },
+  "Arbor_Dragon": {
+    "thumb": "dragons/Arbor_Dragon.webp",
+    "large": "dragons/Arbor_Dragon_large.webp"
+  },
+  "Arcane_Dragon": {
+    "thumb": "dragons/Arcane_Dragon.webp",
+    "large": "dragons/Arcane_Dragon_large.webp"
+  },
+  "Arcrider_Dragon": {
+    "thumb": "dragons/Arcrider_Dragon.webp"
+  },
+  "Arctic_Dragon": {
+    "thumb": "dragons/Arctic_Dragon.webp",
+    "large": "dragons/Arctic_Dragon_large.webp"
+  },
+  "Arcturian_Dragon": {
+    "thumb": "dragons/Arcturian_Dragon.webp"
+  },
+  "Arid_Dragon": {
+    "thumb": "dragons/Arid_Dragon.webp"
+  },
+  "Ariesian_Dragon": {
+    "thumb": "dragons/Ariesian_Dragon.webp"
+  },
+  "Armament_Dragon": {
+    "thumb": "dragons/Armament_Dragon.webp"
+  },
+  "Armor_Dragon": {
+    "thumb": "dragons/Armor_Dragon.webp"
+  },
+  "Ash_Dragon": {
+    "thumb": "dragons/Ash_Dragon.webp"
+  },
+  "Astraline_Dragon": {
+    "thumb": "dragons/Astraline_Dragon.webp"
+  },
+  "Atramento_Dragon": {
+    "thumb": "dragons/Atramento_Dragon.webp"
+  },
+  "Aubergine_Dragon": {
+    "thumb": "dragons/Aubergine_Dragon.webp"
+  },
+  "Auroch_Dragon": {
+    "thumb": "dragons/Auroch_Dragon.webp"
+  },
+  "Aurora_Dragon": {
+    "thumb": "dragons/Aurora_Dragon.webp",
+    "large": "dragons/Aurora_Dragon_large.webp"
+  },
+  "Aurum_Dragon": {
+    "thumb": "dragons/Aurum_Dragon.webp"
+  },
+  "Autumn_Dragon": {
+    "thumb": "dragons/Autumn_Dragon.webp"
+  },
+  "Avarice_Dragon": {
+    "thumb": "dragons/Avarice_Dragon.webp",
+    "large": "dragons/Avarice_Dragon_large.webp"
+  },
+  "Awoo_Dragon": {
+    "thumb": "dragons/Awoo_Dragon.webp",
+    "large": "dragons/Awoo_Dragon_large.webp"
+  },
+  "Aykula_Dragon": {
+    "thumb": "dragons/Aykula_Dragon.webp",
+    "large": "dragons/Aykula_Dragon_large.webp"
+  },
+  "Azurite_Dragon": {
+    "thumb": "dragons/Azurite_Dragon.webp"
+  },
+  "Bakey_Dragon": {
+    "thumb": "dragons/Bakey_Dragon.webp",
+    "large": "dragons/Bakey_Dragon_large.webp"
+  },
+  "Barbarous_Dragon": {
+    "thumb": "dragons/Barbarous_Dragon.webp",
+    "large": "dragons/Barbarous_Dragon_large.webp"
+  },
+  "Barite_Dragon": {
+    "thumb": "dragons/Barite_Dragon.webp",
+    "large": "dragons/Barite_Dragon_large.webp"
+  },
+  "Barkskin_Dragon": {
+    "thumb": "dragons/Barkskin_Dragon.webp",
+    "large": "dragons/Barkskin_Dragon_large.webp"
+  },
+  "Basket_Dragon": {
+    "thumb": "dragons/Basket_Dragon.webp",
+    "large": "dragons/Basket_Dragon_large.webp"
+  },
+  "Bastion_Dragon": {
+    "thumb": "dragons/Bastion_Dragon.webp"
+  },
+  "Bearded_Dragon": {
+    "thumb": "dragons/Bearded_Dragon.webp",
+    "large": "dragons/Bearded_Dragon_large.webp"
+  },
+  "Begonia_Dragon": {
+    "thumb": "dragons/Begonia_Dragon.webp",
+    "large": "dragons/Begonia_Dragon_large.webp"
+  },
+  "Bellflower_Dragon": {
+    "thumb": "dragons/Bellflower_Dragon.webp"
+  },
+  "Berry_Dragon": {
+    "thumb": "dragons/Berry_Dragon.webp",
+    "large": "dragons/Berry_Dragon_large.webp"
+  },
+  "Bicentennial_Dragon": {
+    "thumb": "dragons/Bicentennial_Dragon.webp",
+    "large": "dragons/Bicentennial_Dragon_large.webp"
+  },
+  "Bilby_Dragon": {
+    "thumb": "dragons/Bilby_Dragon.webp"
+  },
+  "Binky_Dragon": {
+    "thumb": "dragons/Binky_Dragon.webp"
+  },
+  "Bismuth_Dragon": {
+    "thumb": "dragons/Bismuth_Dragon.webp",
+    "large": "dragons/Bismuth_Dragon_large.webp"
+  },
+  "Bizurian_Dragon": {
+    "thumb": "dragons/Bizurian_Dragon.webp"
+  },
+  "Blazing_Dragon": {
+    "thumb": "dragons/Blazing_Dragon.webp",
+    "large": "dragons/Blazing_Dragon_large.webp"
+  },
+  "Blazing_Gale_Dragon": {
+    "thumb": "dragons/Blazing_Gale_Dragon.webp"
+  },
+  "Blightwing_Dragon": {
+    "thumb": "dragons/Blightwing_Dragon.webp"
+  },
+  "Blizzard_Dragon": {
+    "thumb": "dragons/Blizzard_Dragon.webp",
+    "large": "dragons/Blizzard_Dragon_large.webp"
+  },
+  "Bloatato_Dragon": {
+    "thumb": "dragons/Bloatato_Dragon.webp"
+  },
+  "Blobert_Dragon": {
+    "thumb": "dragons/Blobert_Dragon.webp",
+    "large": "dragons/Blobert_Dragon_large.webp"
+  },
+  "Bloom_Dragon": {
+    "thumb": "dragons/Bloom_Dragon.webp",
+    "large": "dragons/Bloom_Dragon_large.webp"
+  },
+  "Blossom_Dragon": {
+    "thumb": "dragons/Blossom_Dragon.webp"
+  },
+  "Blue_Fire_Dragon": {
+    "thumb": "dragons/Blue_Fire_Dragon.webp"
+  },
+  "Blue_Moon_Dragon": {
+    "thumb": "dragons/Blue_Moon_Dragon.webp"
+  },
+  "Bog_Dragon": {
+    "thumb": "dragons/Bog_Dragon.webp"
+  },
+  "Bogberry_Dragon": {
+    "thumb": "dragons/Bogberry_Dragon.webp",
+    "large": "dragons/Bogberry_Dragon_large.webp"
+  },
+  "Bone_Dragon": {
+    "thumb": "dragons/Bone_Dragon.webp"
+  },
+  "Bonescale_Dragon": {
+    "thumb": "dragons/Bonescale_Dragon.webp"
+  },
+  "Boreal_Dragon": {
+    "thumb": "dragons/Boreal_Dragon.webp",
+    "large": "dragons/Boreal_Dragon_large.webp"
+  },
+  "Bouldershock_Dragon": {
+    "thumb": "dragons/Bouldershock_Dragon.webp"
+  },
+  "Bounteous_Dragon": {
+    "thumb": "dragons/Bounteous_Dragon.webp",
+    "large": "dragons/Bounteous_Dragon_large.webp"
+  },
+  "Bounty_Dragon": {
+    "thumb": "dragons/Bounty_Dragon.webp"
+  },
+  "Bouquet_Dragon": {
+    "thumb": "dragons/Bouquet_Dragon.webp",
+    "large": "dragons/Bouquet_Dragon_large.webp"
+  },
+  "Brainiac_Dragon": {
+    "thumb": "dragons/Brainiac_Dragon.webp"
+  },
+  "Bramble_Dragon": {
+    "thumb": "dragons/Bramble_Dragon.webp",
+    "large": "dragons/Bramble_Dragon_large.webp"
+  },
+  "Brass_Dragon": {
+    "thumb": "dragons/Brass_Dragon.webp"
+  },
+  "Brilliant_Dragon": {
+    "thumb": "dragons/Brilliant_Dragon.webp"
+  },
+  "Brizoni_Dragon": {
+    "thumb": "dragons/Brizoni_Dragon.webp"
+  },
+  "Bronze_Dragon": {
+    "thumb": "dragons/Bronze_Dragon.webp"
+  },
+  "Bronze_Olympus_Dragon": {
+    "thumb": "dragons/Bronze_Olympus_Dragon.webp"
+  },
+  "Brood_Dragon": {
+    "thumb": "dragons/Brood_Dragon.webp"
+  },
+  "Bruntal_Dragon": {
+    "thumb": "dragons/Bruntal_Dragon.webp"
+  },
+  "Brutiful_Dragon": {
+    "thumb": "dragons/Brutiful_Dragon.webp",
+    "large": "dragons/Brutiful_Dragon_large.webp"
+  },
+  "Bubble_Dragon": {
+    "thumb": "dragons/Bubble_Dragon.webp"
+  },
+  "Bubbly_Dragon": {
+    "thumb": "dragons/Bubbly_Dragon.webp"
+  },
+  "Bumi_Dragon": {
+    "thumb": "dragons/Bumi_Dragon.webp"
+  },
+  "Burglehoo_Dragon": {
+    "thumb": "dragons/Burglehoo_Dragon.webp",
+    "large": "dragons/Burglehoo_Dragon_large.webp"
+  },
+  "Burrow_Dragon": {
+    "thumb": "dragons/Burrow_Dragon.webp",
+    "large": "dragons/Burrow_Dragon_large.webp"
+  },
+  "Busby_Dragon": {
+    "thumb": "dragons/Busby_Dragon.webp"
+  },
+  "Bushwhack_Dragon": {
+    "thumb": "dragons/Bushwhack_Dragon.webp"
+  },
+  "Buttercup_Dragon": {
+    "thumb": "dragons/Buttercup_Dragon.webp"
+  },
+  "Butterfly_Dragon": {
+    "thumb": "dragons/Butterfly_Dragon.webp",
+    "large": "dragons/Butterfly_Dragon_large.webp"
+  },
+  "Cactus_Dragon": {
+    "thumb": "dragons/Cactus_Dragon.webp"
+  },
+  "Cairn_Dragon": {
+    "thumb": "dragons/Cairn_Dragon.webp"
+  },
+  "Candescent_Dragon": {
+    "thumb": "dragons/Candescent_Dragon.webp"
+  },
+  "Candlecrown_Dragon": {
+    "thumb": "dragons/Candlecrown_Dragon.webp"
+  },
+  "Candycorn_Dragon": {
+    "thumb": "dragons/Candycorn_Dragon.webp"
+  },
+  "Canna_Dragon": {
+    "thumb": "dragons/Canna_Dragon.webp"
+  },
+  "Cansian_Dragon": {
+    "thumb": "dragons/Cansian_Dragon.webp"
+  },
+  "Canvas_Dragon": {
+    "thumb": "dragons/Canvas_Dragon.webp",
+    "large": "dragons/Canvas_Dragon_large.webp"
+  },
+  "Capricornian_Dragon": {
+    "thumb": "dragons/Capricornian_Dragon.webp"
+  },
+  "Caramelo_Dragon": {
+    "thumb": "dragons/Caramelo_Dragon.webp"
+  },
+  "Carnival_Dragon": {
+    "thumb": "dragons/Carnival_Dragon.webp",
+    "large": "dragons/Carnival_Dragon_large.webp"
+  },
+  "Cave_Dragon": {
+    "thumb": "dragons/Cave_Dragon.webp"
+  },
+  "Cecropia_Dragon": {
+    "thumb": "dragons/Cecropia_Dragon.webp"
+  },
+  "Celerulean_Dragon": {
+    "thumb": "dragons/Celerulean_Dragon.webp",
+    "large": "dragons/Celerulean_Dragon_large.webp"
+  },
+  "Celtic_Dragon": {
+    "thumb": "dragons/Celtic_Dragon.webp"
+  },
+  "Century_Dragon": {
+    "thumb": "dragons/Century_Dragon.webp",
+    "large": "dragons/Century_Dragon_large.webp"
+  },
+  "Cerberus_Dragon": {
+    "thumb": "dragons/Cerberus_Dragon.webp"
+  },
+  "Chaiko_Dragon": {
+    "thumb": "dragons/Chaiko_Dragon.webp"
+  },
+  "Char_Dragon": {
+    "thumb": "dragons/Char_Dragon.webp"
+  },
+  "Charlatan_Dragon": {
+    "thumb": "dragons/Charlatan_Dragon.webp",
+    "large": "dragons/Charlatan_Dragon_large.webp"
+  },
+  "Cherrie_Dragon": {
+    "thumb": "dragons/Cherrie_Dragon.webp"
+  },
+  "Chikipea_Dragon": {
+    "thumb": "dragons/Chikipea_Dragon.webp"
+  },
+  "Chime_Dragon": {
+    "thumb": "dragons/Chime_Dragon.webp"
+  },
+  "Chimmit_Dragon": {
+    "thumb": "dragons/Chimmit_Dragon.webp",
+    "large": "dragons/Chimmit_Dragon_large.webp"
+  },
+  "Chimneypuff_Dragon": {
+    "thumb": "dragons/Chimneypuff_Dragon.webp"
+  },
+  "Chipichipi_Dragon": {
+    "thumb": "dragons/Chipichipi_Dragon.webp"
+  },
+  "Chitin_Dragon": {
+    "thumb": "dragons/Chitin_Dragon.webp"
+  },
+  "Chochin_Dragon": {
+    "thumb": "dragons/Chochin_Dragon.webp",
+    "large": "dragons/Chochin_Dragon_large.webp"
+  },
+  "Chomp_Dragon": {
+    "thumb": "dragons/Chomp_Dragon.webp"
+  },
+  "Chorister_Dragon": {
+    "thumb": "dragons/Chorister_Dragon.webp"
+  },
+  "Chromacorn_Dragon": {
+    "thumb": "dragons/Chromacorn_Dragon.webp"
+  },
+  "Chrome_Dragon": {
+    "thumb": "dragons/Chrome_Dragon.webp"
+  },
+  "Chrysalis_Dragon": {
+    "thumb": "dragons/Chrysalis_Dragon.webp"
+  },
+  "Chuck_Dragon": {
+    "thumb": "dragons/Chuck_Dragon.webp"
+  },
+  "Clairvoyant_Dragon": {
+    "thumb": "dragons/Clairvoyant_Dragon.webp"
+  },
+  "Classical_Dragon": {
+    "thumb": "dragons/Classical_Dragon.webp"
+  },
+  "Clover_Dragon": {
+    "thumb": "dragons/Clover_Dragon.webp",
+    "large": "dragons/Clover_Dragon_large.webp"
+  },
+  "Coal_Dragon": {
+    "thumb": "dragons/Coal_Dragon.webp"
+  },
+  "Cocoahollow_Dragon": {
+    "thumb": "dragons/Cocoahollow_Dragon.webp"
+  },
+  "Cold_Dragon": {
+    "thumb": "dragons/Cold_Dragon.webp"
+  },
+  "Cold_Rift_Dragon": {
+    "thumb": "dragons/Cold_Rift_Dragon.webp"
+  },
+  "Coldcoil_Dragon": {
+    "thumb": "dragons/Coldcoil_Dragon.webp"
+  },
+  "Coldforge_Dragon": {
+    "thumb": "dragons/Coldforge_Dragon.webp"
+  },
+  "Combustion_Dragon": {
+    "thumb": "dragons/Combustion_Dragon.webp"
+  },
+  "Comet_Dragon": {
+    "thumb": "dragons/Comet_Dragon.webp",
+    "large": "dragons/Comet_Dragon_large.webp"
+  },
+  "Conch_Dragon": {
+    "thumb": "dragons/Conch_Dragon.webp"
+  },
+  "Conifer_Dragon": {
+    "thumb": "dragons/Conifer_Dragon.webp"
+  },
+  "Construct_Dragon": {
+    "thumb": "dragons/Construct_Dragon.webp",
+    "large": "dragons/Construct_Dragon_large.webp"
+  },
+  "Copper_Dragon": {
+    "thumb": "dragons/Copper_Dragon.webp"
+  },
+  "Coral_Dragon": {
+    "thumb": "dragons/Coral_Dragon.webp"
+  },
+  "Corrupticorn_Dragon": {
+    "thumb": "dragons/Corrupticorn_Dragon.webp"
+  },
+  "Corsair_Dragon": {
+    "thumb": "dragons/Corsair_Dragon.webp",
+    "large": "dragons/Corsair_Dragon_large.webp"
+  },
+  "Cotton_Dragon": {
+    "thumb": "dragons/Cotton_Dragon.webp"
+  },
+  "Country_Dragon": {
+    "thumb": "dragons/Country_Dragon.webp"
+  },
+  "Crackle_Dragon": {
+    "thumb": "dragons/Crackle_Dragon.webp",
+    "large": "dragons/Crackle_Dragon_large.webp"
+  },
+  "Crawler_Dragon": {
+    "thumb": "dragons/Crawler_Dragon.webp",
+    "large": "dragons/Crawler_Dragon_large.webp"
+  },
+  "Crypt_Dragon": {
+    "thumb": "dragons/Crypt_Dragon.webp"
+  },
+  "Crystal_Dragon": {
+    "thumb": "dragons/Crystal_Dragon.webp"
+  },
+  "Cubicle_Dragon": {
+    "thumb": "dragons/Cubicle_Dragon.webp"
+  },
+  "Cuddlewing_Dragon": {
+    "thumb": "dragons/Cuddlewing_Dragon.webp"
+  },
+  "Cumberpatch_Dragon": {
+    "thumb": "dragons/Cumberpatch_Dragon.webp"
+  },
+  "Cumulus_Dragon": {
+    "thumb": "dragons/Cumulus_Dragon.webp"
+  },
+  "Cupcake_Dragon": {
+    "thumb": "dragons/Cupcake_Dragon.webp"
+  },
+  "Cupido_Dragon": {
+    "thumb": "dragons/Cupido_Dragon.webp"
+  },
+  "Curlyleaf_Dragon": {
+    "thumb": "dragons/Curlyleaf_Dragon.webp"
+  },
+  "Current_Dragon": {
+    "thumb": "dragons/Current_Dragon.webp"
+  },
+  "Curse_Dragon": {
+    "thumb": "dragons/Curse_Dragon.webp",
+    "large": "dragons/Curse_Dragon_large.webp"
+  },
+  "Cyclamen_Dragon": {
+    "thumb": "dragons/Cyclamen_Dragon.webp",
+    "large": "dragons/Cyclamen_Dragon_large.webp"
+  },
+  "Cyclone_Dragon": {
+    "thumb": "dragons/Cyclone_Dragon.webp",
+    "large": "dragons/Cyclone_Dragon_large.webp"
+  },
+  "Cyclops_Dragon": {
+    "thumb": "dragons/Cyclops_Dragon.webp",
+    "large": "dragons/Cyclops_Dragon_large.webp"
+  },
+  "Daffadowndilly_Dragon": {
+    "thumb": "dragons/Daffadowndilly_Dragon.webp",
+    "large": "dragons/Daffadowndilly_Dragon_large.webp"
+  },
+  "Dancey_Dragon": {
+    "thumb": "dragons/Dancey_Dragon.webp"
+  },
+  "Dandelion_Dragon": {
+    "thumb": "dragons/Dandelion_Dragon.webp"
+  },
+  "Dapplethorn_Dragon": {
+    "thumb": "dragons/Dapplethorn_Dragon.webp",
+    "large": "dragons/Dapplethorn_Dragon_large.webp"
+  },
+  "Darcoil_Dragon": {
+    "thumb": "dragons/Darcoil_Dragon.webp"
+  },
+  "Darcowl_Dragon": {
+    "thumb": "dragons/Darcowl_Dragon.webp",
+    "large": "dragons/Darcowl_Dragon_large.webp"
+  },
+  "Dargon_Dragon": {
+    "thumb": "dragons/Dargon_Dragon.webp"
+  },
+  "Dark_Dragon": {
+    "thumb": "dragons/Dark_Dragon.webp",
+    "large": "dragons/Dark_Dragon_large.webp"
+  },
+  "Dark_Rift_Dragon": {
+    "thumb": "dragons/Dark_Rift_Dragon.webp",
+    "large": "dragons/Dark_Rift_Dragon_large.webp"
+  },
+  "Darkarm_Dragon": {
+    "thumb": "dragons/Darkarm_Dragon.webp",
+    "large": "dragons/Darkarm_Dragon_large.webp"
+  },
+  "Darkling_Dragon": {
+    "thumb": "dragons/Darkling_Dragon.webp",
+    "large": "dragons/Darkling_Dragon_large.webp"
+  },
+  "Darkmatter_Dragon": {
+    "thumb": "dragons/Darkmatter_Dragon.webp"
+  },
+  "Dartwing_Dragon": {
+    "thumb": "dragons/Dartwing_Dragon.webp",
+    "large": "dragons/Dartwing_Dragon_large.webp"
+  },
+  "Dash_Dragon": {
+    "thumb": "dragons/Dash_Dragon.webp"
+  },
+  "Davinese_Dragon": {
+    "thumb": "dragons/Davinese_Dragon.webp"
+  },
+  "Dawn_Dragon": {
+    "thumb": "dragons/Dawn_Dragon.webp",
+    "large": "dragons/Dawn_Dragon_large.webp"
+  },
+  "Dawnbringer_Dragon": {
+    "thumb": "dragons/Dawnbringer_Dragon.webp"
+  },
+  "Daydream_Dragon": {
+    "thumb": "dragons/Daydream_Dragon.webp"
+  },
+  "Daylily_Dragon": {
+    "thumb": "dragons/Daylily_Dragon.webp",
+    "large": "dragons/Daylily_Dragon_large.webp"
+  },
+  "Dazzle_Dragon": {
+    "thumb": "dragons/Dazzle_Dragon.webp"
+  },
+  "Dazzling_Dragon": {
+    "thumb": "dragons/Dazzling_Dragon.webp",
+    "large": "dragons/Dazzling_Dragon_large.webp"
+  },
+  "Decay_Dragon": {
+    "thumb": "dragons/Decay_Dragon.webp"
+  },
+  "Defflorescence_Dragon": {
+    "thumb": "dragons/Defflorescence_Dragon.webp"
+  },
+  "Delicia_Dragon": {
+    "thumb": "dragons/Delicia_Dragon.webp"
+  },
+  "Delight_Dragon": {
+    "thumb": "dragons/Delight_Dragon.webp"
+  },
+  "Delirium_Dragon": {
+    "thumb": "dragons/Delirium_Dragon.webp",
+    "large": "dragons/Delirium_Dragon_large.webp"
+  },
+  "Derecho_Dragon": {
+    "thumb": "dragons/Derecho_Dragon.webp",
+    "large": "dragons/Derecho_Dragon_large.webp"
+  },
+  "Diamond_Dragon": {
+    "thumb": "dragons/Diamond_Dragon.webp",
+    "large": "dragons/Diamond_Dragon_large.webp"
+  },
+  "Diggy_Dragon": {
+    "thumb": "dragons/Diggy_Dragon.webp",
+    "large": "dragons/Diggy_Dragon_large.webp"
+  },
+  "Dittoglide_Dragon": {
+    "thumb": "dragons/Dittoglide_Dragon.webp"
+  },
+  "Divi_Dragon": {
+    "thumb": "dragons/Divi_Dragon.webp"
+  },
+  "Djinni_Dragon": {
+    "thumb": "dragons/Djinni_Dragon.webp"
+  },
+  "Dodo_Dragon": {
+    "thumb": "dragons/Dodo_Dragon.webp"
+  },
+  "Doily_Dragon": {
+    "thumb": "dragons/Doily_Dragon.webp"
+  },
+  "Dortal_Dragon": {
+    "thumb": "dragons/Dortal_Dragon.webp",
+    "large": "dragons/Dortal_Dragon_large.webp"
+  },
+  "Dotty_Dragon": {
+    "thumb": "dragons/Dotty_Dragon.webp",
+    "large": "dragons/Dotty_Dragon_large.webp"
+  },
+  "Double_Leap_Year_Dragon": {
+    "thumb": "dragons/Double_Leap_Year_Dragon.webp",
+    "large": "dragons/Double_Leap_Year_Dragon_large.webp"
+  },
+  "Double_Rainbow_Dragon": {
+    "thumb": "dragons/Double_Rainbow_Dragon.webp",
+    "large": "dragons/Double_Rainbow_Dragon_large.webp"
+  },
+  "Dousa_Dragon": {
+    "thumb": "dragons/Dousa_Dragon.webp",
+    "large": "dragons/Dousa_Dragon_large.webp"
+  },
+  "Dracabra_Dragon": {
+    "thumb": "dragons/Dracabra_Dragon.webp",
+    "large": "dragons/Dracabra_Dragon_large.webp"
+  },
+  "Drack_o_Lantern_Dragon": {
+    "thumb": "dragons/Drack_o_Lantern_Dragon.webp",
+    "large": "dragons/Drack_o_Lantern_Dragon_large.webp"
+  },
+  "Dracomancy_1_Dragon": {
+    "thumb": "dragons/Dracomancy_1_Dragon.webp",
+    "large": "dragons/Dracomancy_1_Dragon_large.webp"
+  },
+  "Dracomancy_2_Dragon": {
+    "thumb": "dragons/Dracomancy_2_Dragon.webp",
+    "large": "dragons/Dracomancy_2_Dragon_large.webp"
+  },
+  "Dracomancy_3_Dragon": {
+    "thumb": "dragons/Dracomancy_3_Dragon.webp",
+    "large": "dragons/Dracomancy_3_Dragon_large.webp"
+  },
+  "Dracomancy_4_Dragon": {
+    "thumb": "dragons/Dracomancy_4_Dragon.webp"
+  },
+  "Dragpir_Dragon": {
+    "thumb": "dragons/Dragpir_Dragon.webp"
+  },
+  "Drak_E_Dragon": {
+    "thumb": "dragons/Drak_E_Dragon.webp"
+  },
+  "Dream_Dragon": {
+    "thumb": "dragons/Dream_Dragon.webp",
+    "large": "dragons/Dream_Dragon_large.webp"
+  },
+  "Drifter_Dragon": {
+    "thumb": "dragons/Drifter_Dragon.webp"
+  },
+  "Dumi_Dragon": {
+    "thumb": "dragons/Dumi_Dragon.webp"
+  },
+  "Dungeon_Dragon": {
+    "thumb": "dragons/Dungeon_Dragon.webp"
+  },
+  "Dusk_Dragon": {
+    "thumb": "dragons/Dusk_Dragon.webp",
+    "large": "dragons/Dusk_Dragon_large.webp"
+  },
+  "Duskwing_Dragon": {
+    "thumb": "dragons/Duskwing_Dragon.webp"
+  },
+  "Dustroyer_Dragon": {
+    "thumb": "dragons/Dustroyer_Dragon.webp",
+    "large": "dragons/Dustroyer_Dragon_large.webp"
+  },
+  "Dusty_Dragon": {
+    "thumb": "dragons/Dusty_Dragon.webp"
+  },
+  "Earth_Dragon": {
+    "thumb": "dragons/Earth_Dragon.webp"
+  },
+  "Earth_Rift_Dragon": {
+    "thumb": "dragons/Earth_Rift_Dragon.webp"
+  },
+  "Earthcore_Dragon": {
+    "thumb": "dragons/Earthcore_Dragon.webp"
+  },
+  "Eaves_Dragon": {
+    "thumb": "dragons/Eaves_Dragon.webp",
+    "large": "dragons/Eaves_Dragon_large.webp"
+  },
+  "Efreet_Dragon": {
+    "thumb": "dragons/Efreet_Dragon.webp"
+  },
+  "Eggony_Dragon": {
+    "thumb": "dragons/Eggony_Dragon.webp",
+    "large": "dragons/Eggony_Dragon_large.webp"
+  },
+  "Eir_Dragon": {
+    "thumb": "dragons/Eir_Dragon.webp",
+    "large": "dragons/Eir_Dragon_large.webp"
+  },
+  "Eldritch_Dragon": {
+    "thumb": "dragons/Eldritch_Dragon.webp",
+    "large": "dragons/Eldritch_Dragon_large.webp"
+  },
+  "Electrum_Dragon": {
+    "thumb": "dragons/Electrum_Dragon.webp",
+    "large": "dragons/Electrum_Dragon_large.webp"
+  },
+  "Elegant_Dragon": {
+    "thumb": "dragons/Elegant_Dragon.webp"
+  },
+  "Elkar_Dragon": {
+    "thumb": "dragons/Elkar_Dragon.webp"
+  },
+  "Elysium_Dragon": {
+    "thumb": "dragons/Elysium_Dragon.webp",
+    "large": "dragons/Elysium_Dragon_large.webp"
+  },
+  "Ember_Dragon": {
+    "thumb": "dragons/Ember_Dragon.webp"
+  },
+  "Embossed_Dragon": {
+    "thumb": "dragons/Embossed_Dragon.webp",
+    "large": "dragons/Embossed_Dragon_large.webp"
+  },
+  "Emburn_Dragon": {
+    "thumb": "dragons/Emburn_Dragon.webp",
+    "large": "dragons/Emburn_Dragon_large.webp"
+  },
+  "Emerald_Dragon": {
+    "thumb": "dragons/Emerald_Dragon.webp",
+    "large": "dragons/Emerald_Dragon_large.webp"
+  },
+  "Enfis_Dragon": {
+    "thumb": "dragons/Enfis_Dragon.webp",
+    "large": "dragons/Enfis_Dragon_large.webp"
+  },
+  "Entwined_Dragon": {
+    "thumb": "dragons/Entwined_Dragon.webp",
+    "large": "dragons/Entwined_Dragon_large.webp"
+  },
+  "Epoch_Dragon": {
+    "thumb": "dragons/Epoch_Dragon.webp"
+  },
+  "Equinox_Dragon": {
+    "thumb": "dragons/Equinox_Dragon.webp",
+    "large": "dragons/Equinox_Dragon_large.webp"
+  },
+  "Eridanian_Dragon": {
+    "thumb": "dragons/Eridanian_Dragon.webp",
+    "large": "dragons/Eridanian_Dragon_large.webp"
+  },
+  "Erudine_Dragon": {
+    "thumb": "dragons/Erudine_Dragon.webp"
+  },
+  "Etch_Dragon": {
+    "thumb": "dragons/Etch_Dragon.webp"
+  },
+  "Euryale_Dragon": {
+    "thumb": "dragons/Euryale_Dragon.webp",
+    "large": "dragons/Euryale_Dragon_large.webp"
+  },
+  "Eve_Dragon": {
+    "thumb": "dragons/Eve_Dragon.webp",
+    "large": "dragons/Eve_Dragon_large.webp"
+  },
+  "Everfrost_Dragon": {
+    "thumb": "dragons/Everfrost_Dragon.webp"
+  },
+  "Evergreen_Dragon": {
+    "thumb": "dragons/Evergreen_Dragon.webp"
+  },
+  "Eww_Dragon": {
+    "thumb": "dragons/Eww_Dragon.webp"
+  },
+  "Exandrew_Dragon": {
+    "thumb": "dragons/Exandrew_Dragon.webp"
+  },
+  "Exterrean_Dragon": {
+    "thumb": "dragons/Exterrean_Dragon.webp"
+  },
+  "Fae_Dragon": {
+    "thumb": "dragons/Fae_Dragon.webp"
+  },
+  "Faire_Dragon": {
+    "thumb": "dragons/Faire_Dragon.webp",
+    "large": "dragons/Faire_Dragon_large.webp"
+  },
+  "Fairyoak_Dragon": {
+    "thumb": "dragons/Fairyoak_Dragon.webp"
+  },
+  "Fates_Dragon": {
+    "thumb": "dragons/Fates_Dragon.webp"
+  },
+  "Faux_Dragon": {
+    "thumb": "dragons/Faux_Dragon.webp"
+  },
+  "Feast_Dragon": {
+    "thumb": "dragons/Feast_Dragon.webp",
+    "large": "dragons/Feast_Dragon_large.webp"
+  },
+  "Feiya_Dragon": {
+    "thumb": "dragons/Feiya_Dragon.webp"
+  },
+  "Festive_Dragon": {
+    "thumb": "dragons/Festive_Dragon.webp",
+    "large": "dragons/Festive_Dragon_large.webp"
+  },
+  "Fever_Dragon": {
+    "thumb": "dragons/Fever_Dragon.webp",
+    "large": "dragons/Fever_Dragon_large.webp"
+  },
+  "Fire_Dragon": {
+    "thumb": "dragons/Fire_Dragon.webp"
+  },
+  "Fire_Rift_Dragon": {
+    "thumb": "dragons/Fire_Rift_Dragon.webp"
+  },
+  "Fireflight_Dragon": {
+    "thumb": "dragons/Fireflight_Dragon.webp"
+  },
+  "Firefly_Dragon": {
+    "thumb": "dragons/Firefly_Dragon.webp"
+  },
+  "Firevine_Dragon": {
+    "thumb": "dragons/Firevine_Dragon.webp"
+  },
+  "Firework_Dragon": {
+    "thumb": "dragons/Firework_Dragon.webp",
+    "large": "dragons/Firework_Dragon_large.webp"
+  },
+  "Fissure_Dragon": {
+    "thumb": "dragons/Fissure_Dragon.webp"
+  },
+  "Flamegobbler_Dragon": {
+    "thumb": "dragons/Flamegobbler_Dragon.webp",
+    "large": "dragons/Flamegobbler_Dragon_large.webp"
+  },
+  "Flamindos_Dragon": {
+    "thumb": "dragons/Flamindos_Dragon.webp"
+  },
+  "Flash_Dragon": {
+    "thumb": "dragons/Flash_Dragon.webp"
+  },
+  "Flicker_Dragon": {
+    "thumb": "dragons/Flicker_Dragon.webp",
+    "large": "dragons/Flicker_Dragon_large.webp"
+  },
+  "Flickerflame_Dragon": {
+    "thumb": "dragons/Flickerflame_Dragon.webp"
+  },
+  "Florea_Dragon": {
+    "thumb": "dragons/Florea_Dragon.webp"
+  },
+  "Floristry_Dragon": {
+    "thumb": "dragons/Floristry_Dragon.webp"
+  },
+  "Flower_Dragon": {
+    "thumb": "dragons/Flower_Dragon.webp",
+    "large": "dragons/Flower_Dragon_large.webp"
+  },
+  "Flowerhop_Dragon": {
+    "thumb": "dragons/Flowerhop_Dragon.webp"
+  },
+  "Fluffles_Dragon": {
+    "thumb": "dragons/Fluffles_Dragon.webp"
+  },
+  "Fluffydoodle_Dragon": {
+    "thumb": "dragons/Fluffydoodle_Dragon.webp"
+  },
+  "Fluorescent_Dragon": {
+    "thumb": "dragons/Fluorescent_Dragon.webp"
+  },
+  "Flurry_Dragon": {
+    "thumb": "dragons/Flurry_Dragon.webp",
+    "large": "dragons/Flurry_Dragon_large.webp"
+  },
+  "Fog_Dragon": {
+    "thumb": "dragons/Fog_Dragon.webp"
+  },
+  "Fomhar_Dragon": {
+    "thumb": "dragons/Fomhar_Dragon.webp"
+  },
+  "Forest_Dragon": {
+    "thumb": "dragons/Forest_Dragon.webp",
+    "large": "dragons/Forest_Dragon_large.webp"
+  },
+  "Forge_Dragon": {
+    "thumb": "dragons/Forge_Dragon.webp"
+  },
+  "Fortified_Dragon": {
+    "thumb": "dragons/Fortified_Dragon.webp",
+    "large": "dragons/Fortified_Dragon_large.webp"
+  },
+  "Fragolita_Dragon": {
+    "thumb": "dragons/Fragolita_Dragon.webp"
+  },
+  "Frond_Dragon": {
+    "thumb": "dragons/Frond_Dragon.webp",
+    "large": "dragons/Frond_Dragon_large.webp"
+  },
+  "Frons_Dragon": {
+    "thumb": "dragons/Frons_Dragon.webp"
+  },
+  "Frostbite_Dragon": {
+    "thumb": "dragons/Frostbite_Dragon.webp",
+    "large": "dragons/Frostbite_Dragon_large.webp"
+  },
+  "Frostfire_Dragon": {
+    "thumb": "dragons/Frostfire_Dragon.webp"
+  },
+  "Frostflower_Dragon": {
+    "thumb": "dragons/Frostflower_Dragon.webp",
+    "large": "dragons/Frostflower_Dragon_large.webp"
+  },
+  "Frostfluff_Dragon": {
+    "thumb": "dragons/Frostfluff_Dragon.webp"
+  },
+  "Fubuki_Dragon": {
+    "thumb": "dragons/Fubuki_Dragon.webp"
+  },
+  "Fuefuego_Dragon": {
+    "thumb": "dragons/Fuefuego_Dragon.webp",
+    "large": "dragons/Fuefuego_Dragon_large.webp"
+  },
+  "Fulgurite_Dragon": {
+    "thumb": "dragons/Fulgurite_Dragon.webp",
+    "large": "dragons/Fulgurite_Dragon_large.webp"
+  },
+  "Fungus_Dragon": {
+    "thumb": "dragons/Fungus_Dragon.webp"
+  },
+  "Funis_Dragon": {
+    "thumb": "dragons/Funis_Dragon.webp"
+  },
+  "Furrow_Dragon": {
+    "thumb": "dragons/Furrow_Dragon.webp",
+    "large": "dragons/Furrow_Dragon_large.webp"
+  },
+  "Fury_Dragon": {
+    "thumb": "dragons/Fury_Dragon.webp"
+  },
+  "Fushi_Dragon": {
+    "thumb": "dragons/Fushi_Dragon.webp"
+  },
+  "Gamma_Dragon": {
+    "thumb": "dragons/Gamma_Dragon.webp"
+  },
+  "Garden_Dragon": {
+    "thumb": "dragons/Garden_Dragon.webp"
+  },
+  "Gargoyle_Dragon": {
+    "thumb": "dragons/Gargoyle_Dragon.webp",
+    "large": "dragons/Gargoyle_Dragon_large.webp"
+  },
+  "Garland_Dragon": {
+    "thumb": "dragons/Garland_Dragon.webp",
+    "large": "dragons/Garland_Dragon_large.webp"
+  },
+  "Garnet_Dragon": {
+    "thumb": "dragons/Garnet_Dragon.webp"
+  },
+  "Gatren_Dragon": {
+    "thumb": "dragons/Gatren_Dragon.webp"
+  },
+  "Gawk_Dragon": {
+    "thumb": "dragons/Gawk_Dragon.webp"
+  },
+  "Geminian_Dragon": {
+    "thumb": "dragons/Geminian_Dragon.webp"
+  },
+  "Geode_Dragon": {
+    "thumb": "dragons/Geode_Dragon.webp"
+  },
+  "Ghast_Dragon": {
+    "thumb": "dragons/Ghast_Dragon.webp",
+    "large": "dragons/Ghast_Dragon_large.webp"
+  },
+  "Ghost_Dragon": {
+    "thumb": "dragons/Ghost_Dragon.webp"
+  },
+  "Ghostly_Bone_Dragon": {
+    "thumb": "dragons/Ghostly_Bone_Dragon.webp"
+  },
+  "Ghostly_Coal_Dragon": {
+    "thumb": "dragons/Ghostly_Coal_Dragon.webp"
+  },
+  "Ghostly_Cold_Dragon": {
+    "thumb": "dragons/Ghostly_Cold_Dragon.webp"
+  },
+  "Ghostly_Decay_Dragon": {
+    "thumb": "dragons/Ghostly_Decay_Dragon.webp"
+  },
+  "Ghostly_Earth_Dragon": {
+    "thumb": "dragons/Ghostly_Earth_Dragon.webp",
+    "large": "dragons/Ghostly_Earth_Dragon_large.webp"
+  },
+  "Ghostly_Evergreen_Dragon": {
+    "thumb": "dragons/Ghostly_Evergreen_Dragon.webp"
+  },
+  "Ghostly_Fire_Dragon": {
+    "thumb": "dragons/Ghostly_Fire_Dragon.webp",
+    "large": "dragons/Ghostly_Fire_Dragon_large.webp"
+  },
+  "Ghostly_Flower_Dragon": {
+    "thumb": "dragons/Ghostly_Flower_Dragon.webp"
+  },
+  "Ghostly_Ghost_Dragon": {
+    "thumb": "dragons/Ghostly_Ghost_Dragon.webp",
+    "large": "dragons/Ghostly_Ghost_Dragon_large.webp"
+  },
+  "Ghostly_Gift_Dragon": {
+    "thumb": "dragons/Ghostly_Gift_Dragon.webp"
+  },
+  "Ghostly_Glacier_Dragon": {
+    "thumb": "dragons/Ghostly_Glacier_Dragon.webp",
+    "large": "dragons/Ghostly_Glacier_Dragon_large.webp"
+  },
+  "Ghostly_Krampus_Dragon": {
+    "thumb": "dragons/Ghostly_Krampus_Dragon.webp"
+  },
+  "Ghostly_Kringle_Dragon": {
+    "thumb": "dragons/Ghostly_Kringle_Dragon.webp"
+  },
+  "Ghostly_Lava_Dragon": {
+    "thumb": "dragons/Ghostly_Lava_Dragon.webp"
+  },
+  "Ghostly_Lichen_Dragon": {
+    "thumb": "dragons/Ghostly_Lichen_Dragon.webp",
+    "large": "dragons/Ghostly_Lichen_Dragon_large.webp"
+  },
+  "Ghostly_Moss_Dragon": {
+    "thumb": "dragons/Ghostly_Moss_Dragon.webp"
+  },
+  "Ghostly_Mountain_Dragon": {
+    "thumb": "dragons/Ghostly_Mountain_Dragon.webp"
+  },
+  "Ghostly_Nosferatu_Dragon": {
+    "thumb": "dragons/Ghostly_Nosferatu_Dragon.webp"
+  },
+  "Ghostly_Obsidian_Dragon": {
+    "thumb": "dragons/Ghostly_Obsidian_Dragon.webp",
+    "large": "dragons/Ghostly_Obsidian_Dragon_large.webp"
+  },
+  "Ghostly_Oni_Dragon": {
+    "thumb": "dragons/Ghostly_Oni_Dragon.webp",
+    "large": "dragons/Ghostly_Oni_Dragon_large.webp"
+  },
+  "Ghostly_Plant_Dragon": {
+    "thumb": "dragons/Ghostly_Plant_Dragon.webp"
+  },
+  "Ghostly_Poison_Dragon": {
+    "thumb": "dragons/Ghostly_Poison_Dragon.webp"
+  },
+  "Ghostly_Spectre_Dragon": {
+    "thumb": "dragons/Ghostly_Spectre_Dragon.webp",
+    "large": "dragons/Ghostly_Spectre_Dragon_large.webp"
+  },
+  "Ghostly_Spirit_Dragon": {
+    "thumb": "dragons/Ghostly_Spirit_Dragon.webp"
+  },
+  "Ghostly_Tree_Dragon": {
+    "thumb": "dragons/Ghostly_Tree_Dragon.webp"
+  },
+  "Ghostly_Trinket_Dragon": {
+    "thumb": "dragons/Ghostly_Trinket_Dragon.webp"
+  },
+  "Giddle_Dragon": {
+    "thumb": "dragons/Giddle_Dragon.webp"
+  },
+  "Gift_Dragon": {
+    "thumb": "dragons/Gift_Dragon.webp"
+  },
+  "Gildamane_Dragon": {
+    "thumb": "dragons/Gildamane_Dragon.webp"
+  },
+  "Gingerbread_Dragon": {
+    "thumb": "dragons/Gingerbread_Dragon.webp"
+  },
+  "Glacier_Dragon": {
+    "thumb": "dragons/Glacier_Dragon.webp"
+  },
+  "Glare_Dragon": {
+    "thumb": "dragons/Glare_Dragon.webp"
+  },
+  "Glass_Dragon": {
+    "thumb": "dragons/Glass_Dragon.webp"
+  },
+  "Glassia_Dragon": {
+    "thumb": "dragons/Glassia_Dragon.webp"
+  },
+  "Glasswing_Dragon": {
+    "thumb": "dragons/Glasswing_Dragon.webp"
+  },
+  "Glider_Dragon": {
+    "thumb": "dragons/Glider_Dragon.webp",
+    "large": "dragons/Glider_Dragon_large.webp"
+  },
+  "Glimmer_Dragon": {
+    "thumb": "dragons/Glimmer_Dragon.webp",
+    "large": "dragons/Glimmer_Dragon_large.webp"
+  },
+  "Glimmerwing_Dragon": {
+    "thumb": "dragons/Glimmerwing_Dragon.webp"
+  },
+  "Glitz_Dragon": {
+    "thumb": "dragons/Glitz_Dragon.webp",
+    "large": "dragons/Glitz_Dragon_large.webp"
+  },
+  "Glowwing_Dragon": {
+    "thumb": "dragons/Glowwing_Dragon.webp"
+  },
+  "Glyph_Dragon": {
+    "thumb": "dragons/Glyph_Dragon.webp"
+  },
+  "Gold_Dragon": {
+    "thumb": "dragons/Gold_Dragon.webp",
+    "large": "dragons/Gold_Dragon_large.webp"
+  },
+  "Gold_Olympus_Dragon": {
+    "thumb": "dragons/Gold_Olympus_Dragon.webp"
+  },
+  "Gourd_Dragon": {
+    "thumb": "dragons/Gourd_Dragon.webp",
+    "large": "dragons/Gourd_Dragon_large.webp"
+  },
+  "Grace_Dragon": {
+    "thumb": "dragons/Grace_Dragon.webp"
+  },
+  "Grandeur_Dragon": {
+    "thumb": "dragons/Grandeur_Dragon.webp"
+  },
+  "Gravity_Dragon": {
+    "thumb": "dragons/Gravity_Dragon.webp"
+  },
+  "Greenge_Dragon": {
+    "thumb": "dragons/Greenge_Dragon.webp"
+  },
+  "Greenhouse_Dragon": {
+    "thumb": "dragons/Greenhouse_Dragon.webp",
+    "large": "dragons/Greenhouse_Dragon_large.webp"
+  },
+  "Greenty_Dragon": {
+    "thumb": "dragons/Greenty_Dragon.webp"
+  },
+  "Greymatter_Dragon": {
+    "thumb": "dragons/Greymatter_Dragon.webp"
+  },
+  "Grimoire_Dragon": {
+    "thumb": "dragons/Grimoire_Dragon.webp",
+    "large": "dragons/Grimoire_Dragon_large.webp"
+  },
+  "Grin_Dragon": {
+    "thumb": "dragons/Grin_Dragon.webp",
+    "large": "dragons/Grin_Dragon_large.webp"
+  },
+  "Grove_Dragon": {
+    "thumb": "dragons/Grove_Dragon.webp"
+  },
+  "Gryphus_Dragon": {
+    "thumb": "dragons/Gryphus_Dragon.webp"
+  },
+  "Guerrero_Dragon": {
+    "thumb": "dragons/Guerrero_Dragon.webp"
+  },
+  "Gulletail_Dragon": {
+    "thumb": "dragons/Gulletail_Dragon.webp",
+    "large": "dragons/Gulletail_Dragon_large.webp"
+  },
+  "Hail_Dragon": {
+    "thumb": "dragons/Hail_Dragon.webp"
+  },
+  "Hakahaka_Dragon": {
+    "thumb": "dragons/Hakahaka_Dragon.webp",
+    "large": "dragons/Hakahaka_Dragon_large.webp"
+  },
+  "Halo_Dragon": {
+    "thumb": "dragons/Halo_Dragon.webp",
+    "large": "dragons/Halo_Dragon_large.webp"
+  },
+  "Hanno_Dragon": {
+    "thumb": "dragons/Hanno_Dragon.webp"
+  },
+  "Harmony_Dragon": {
+    "thumb": "dragons/Harmony_Dragon.webp",
+    "large": "dragons/Harmony_Dragon_large.webp"
+  },
+  "Harvest_Dragon": {
+    "thumb": "dragons/Harvest_Dragon.webp",
+    "large": "dragons/Harvest_Dragon_large.webp"
+  },
+  "Harvest_Moon_Dragon": {
+    "thumb": "dragons/Harvest_Moon_Dragon.webp"
+  },
+  "Hasu_Dragon": {
+    "thumb": "dragons/Hasu_Dragon.webp",
+    "large": "dragons/Hasu_Dragon_large.webp"
+  },
+  "Haystack_Dragon": {
+    "thumb": "dragons/Haystack_Dragon.webp",
+    "large": "dragons/Haystack_Dragon_large.webp"
+  },
+  "Heat_Dragon": {
+    "thumb": "dragons/Heat_Dragon.webp"
+  },
+  "Heavy_Metal_Dragon": {
+    "thumb": "dragons/Heavy_Metal_Dragon.webp",
+    "large": "dragons/Heavy_Metal_Dragon_large.webp"
+  },
+  "Hedera_Dragon": {
+    "thumb": "dragons/Hedera_Dragon.webp"
+  },
+  "Helianthus_Dragon": {
+    "thumb": "dragons/Helianthus_Dragon.webp"
+  },
+  "Herald_Dragon": {
+    "thumb": "dragons/Herald_Dragon.webp"
+  },
+  "Hex_Dragon": {
+    "thumb": "dragons/Hex_Dragon.webp"
+  },
+  "Hidden_Bolt_Dragon": {
+    "thumb": "dragons/Hidden_Bolt_Dragon.webp"
+  },
+  "Hollow_Dragon": {
+    "thumb": "dragons/Hollow_Dragon.webp"
+  },
+  "Hollowjaw_Dragon": {
+    "thumb": "dragons/Hollowjaw_Dragon.webp"
+  },
+  "Holly_Dragon": {
+    "thumb": "dragons/Holly_Dragon.webp",
+    "large": "dragons/Holly_Dragon_large.webp"
+  },
+  "Honeybrew_Dragon": {
+    "thumb": "dragons/Honeybrew_Dragon.webp",
+    "large": "dragons/Honeybrew_Dragon_large.webp"
+  },
+  "Honeyglow_Dragon": {
+    "thumb": "dragons/Honeyglow_Dragon.webp"
+  },
+  "Honuhonu_Dragon": {
+    "thumb": "dragons/Honuhonu_Dragon.webp",
+    "large": "dragons/Honuhonu_Dragon_large.webp"
+  },
+  "Hooded_Dragon": {
+    "thumb": "dragons/Hooded_Dragon.webp"
+  },
+  "Howl_Dragon": {
+    "thumb": "dragons/Howl_Dragon.webp"
+  },
+  "Huddle_Dragon": {
+    "thumb": "dragons/Huddle_Dragon.webp"
+  },
+  "Humuhumu_Dragon": {
+    "thumb": "dragons/Humuhumu_Dragon.webp",
+    "large": "dragons/Humuhumu_Dragon_large.webp"
+  },
+  "Hydnellum_Dragon": {
+    "thumb": "dragons/Hydnellum_Dragon.webp"
+  },
+  "Hydra_Dragon": {
+    "thumb": "dragons/Hydra_Dragon.webp"
+  },
+  "Hyperion_Dragon": {
+    "thumb": "dragons/Hyperion_Dragon.webp"
+  },
+  "Hypnotic_Dragon": {
+    "thumb": "dragons/Hypnotic_Dragon.webp"
+  },
+  "Ice_Dragon": {
+    "thumb": "dragons/Ice_Dragon.webp"
+  },
+  "Iceberg_Dragon": {
+    "thumb": "dragons/Iceberg_Dragon.webp",
+    "large": "dragons/Iceberg_Dragon_large.webp"
+  },
+  "Icebound_Dragon": {
+    "thumb": "dragons/Icebound_Dragon.webp",
+    "large": "dragons/Icebound_Dragon_large.webp"
+  },
+  "Icecarade_Dragon": {
+    "thumb": "dragons/Icecarade_Dragon.webp"
+  },
+  "Iceclaw_Dragon": {
+    "thumb": "dragons/Iceclaw_Dragon.webp",
+    "large": "dragons/Iceclaw_Dragon_large.webp"
+  },
+  "Iceere_Dragon": {
+    "thumb": "dragons/Iceere_Dragon.webp"
+  },
+  "Ichigo_Dragon": {
+    "thumb": "dragons/Ichigo_Dragon.webp"
+  },
+  "Icy_Torrent_Dragon": {
+    "thumb": "dragons/Icy_Torrent_Dragon.webp"
+  },
+  "Iden_Dragon": {
+    "thumb": "dragons/Iden_Dragon.webp"
+  },
+  "Igluit_Dragon": {
+    "thumb": "dragons/Igluit_Dragon.webp"
+  },
+  "Ignaqtus_Dragon": {
+    "thumb": "dragons/Ignaqtus_Dragon.webp"
+  },
+  "Ignis_Dragon": {
+    "thumb": "dragons/Ignis_Dragon.webp"
+  },
+  "Ignite_Dragon": {
+    "thumb": "dragons/Ignite_Dragon.webp"
+  },
+  "Ikatako_Dragon": {
+    "thumb": "dragons/Ikatako_Dragon.webp",
+    "large": "dragons/Ikatako_Dragon_large.webp"
+  },
+  "Inferno_Dragon": {
+    "thumb": "dragons/Inferno_Dragon.webp"
+  },
+  "Infernus_Dragon": {
+    "thumb": "dragons/Infernus_Dragon.webp"
+  },
+  "Infinitum_Dragon": {
+    "thumb": "dragons/Infinitum_Dragon.webp"
+  },
+  "Infrared_Dragon": {
+    "thumb": "dragons/Infrared_Dragon.webp"
+  },
+  "Invento_Dragon": {
+    "thumb": "dragons/Invento_Dragon.webp"
+  },
+  "Ire_Dragon": {
+    "thumb": "dragons/Ire_Dragon.webp",
+    "large": "dragons/Ire_Dragon_large.webp"
+  },
+  "Iridescent_Dragon": {
+    "thumb": "dragons/Iridescent_Dragon.webp"
+  },
+  "Iron_Blossom_Dragon": {
+    "thumb": "dragons/Iron_Blossom_Dragon.webp"
+  },
+  "Iron_Dragon": {
+    "thumb": "dragons/Iron_Dragon.webp"
+  },
+  "Ironwood_Dragon": {
+    "thumb": "dragons/Ironwood_Dragon.webp"
+  },
+  "Ironwrought_Dragon": {
+    "thumb": "dragons/Ironwrought_Dragon.webp",
+    "large": "dragons/Ironwrought_Dragon_large.webp"
+  },
+  "Ivory_Dragon": {
+    "thumb": "dragons/Ivory_Dragon.webp"
+  },
+  "Ivy_Dragon": {
+    "thumb": "dragons/Ivy_Dragon.webp"
+  },
+  "Jackpot_Dragon": {
+    "thumb": "dragons/Jackpot_Dragon.webp"
+  },
+  "Jade_Dragon": {
+    "thumb": "dragons/Jade_Dragon.webp"
+  },
+  "Jadice_Dragon": {
+    "thumb": "dragons/Jadice_Dragon.webp",
+    "large": "dragons/Jadice_Dragon_large.webp"
+  },
+  "Jamjam_Dragon": {
+    "thumb": "dragons/Jamjam_Dragon.webp"
+  },
+  "Jasmine_Dragon": {
+    "thumb": "dragons/Jasmine_Dragon.webp",
+    "large": "dragons/Jasmine_Dragon_large.webp"
+  },
+  "Jasper_Dragon": {
+    "thumb": "dragons/Jasper_Dragon.webp",
+    "large": "dragons/Jasper_Dragon_large.webp"
+  },
+  "Jawny_Dragon": {
+    "thumb": "dragons/Jawny_Dragon.webp",
+    "large": "dragons/Jawny_Dragon_large.webp"
+  },
+  "Jester_Dragon": {
+    "thumb": "dragons/Jester_Dragon.webp",
+    "large": "dragons/Jester_Dragon_large.webp"
+  },
+  "Jet_Dragon": {
+    "thumb": "dragons/Jet_Dragon.webp"
+  },
+  "Jetstream_Dragon": {
+    "thumb": "dragons/Jetstream_Dragon.webp"
+  },
+  "Jiaolong_Dragon": {
+    "thumb": "dragons/Jiaolong_Dragon.webp",
+    "large": "dragons/Jiaolong_Dragon_large.webp"
+  },
+  "Jiggly_Dragon": {
+    "thumb": "dragons/Jiggly_Dragon.webp",
+    "large": "dragons/Jiggly_Dragon_large.webp"
+  },
+  "Jingle_Dragon": {
+    "thumb": "dragons/Jingle_Dragon.webp"
+  },
+  "Jumpiplop_Dragon": {
+    "thumb": "dragons/Jumpiplop_Dragon.webp"
+  },
+  "Kage_Dragon": {
+    "thumb": "dragons/Kage_Dragon.webp"
+  },
+  "Kaiju_Dragon": {
+    "thumb": "dragons/Kaiju_Dragon.webp",
+    "large": "dragons/Kaiju_Dragon_large.webp"
+  },
+  "Kampos_Dragon": {
+    "thumb": "dragons/Kampos_Dragon.webp"
+  },
+  "Kann_Dragon": {
+    "thumb": "dragons/Kann_Dragon.webp",
+    "large": "dragons/Kann_Dragon_large.webp"
+  },
+  "Karroot_Dragon": {
+    "thumb": "dragons/Karroot_Dragon.webp"
+  },
+  "Kelpie_Dragon": {
+    "thumb": "dragons/Kelpie_Dragon.webp",
+    "large": "dragons/Kelpie_Dragon_large.webp"
+  },
+  "Keraunos_Dragon": {
+    "thumb": "dragons/Keraunos_Dragon.webp",
+    "large": "dragons/Keraunos_Dragon_large.webp"
+  },
+  "Ketu_Dragon": {
+    "thumb": "dragons/Ketu_Dragon.webp"
+  },
+  "Keyper_Dragon": {
+    "thumb": "dragons/Keyper_Dragon.webp"
+  },
+  "Khamsin_Dragon": {
+    "thumb": "dragons/Khamsin_Dragon.webp"
+  },
+  "Kingstone_Dragon": {
+    "thumb": "dragons/Kingstone_Dragon.webp",
+    "large": "dragons/Kingstone_Dragon_large.webp"
+  },
+  "Kite_Dragon": {
+    "thumb": "dragons/Kite_Dragon.webp",
+    "large": "dragons/Kite_Dragon_large.webp"
+  },
+  "Kitse_Dragon": {
+    "thumb": "dragons/Kitse_Dragon.webp"
+  },
+  "Knarr_Dragon": {
+    "thumb": "dragons/Knarr_Dragon.webp",
+    "large": "dragons/Knarr_Dragon_large.webp"
+  },
+  "Koholahola_Dragon": {
+    "thumb": "dragons/Koholahola_Dragon.webp"
+  },
+  "Kotun_Dragon": {
+    "thumb": "dragons/Kotun_Dragon.webp"
+  },
+  "Kraka_Krummi_Dragon": {
+    "thumb": "dragons/Kraka_Krummi_Dragon.webp",
+    "large": "dragons/Kraka_Krummi_Dragon_large.webp"
+  },
+  "Krampus_Dragon": {
+    "thumb": "dragons/Krampus_Dragon.webp",
+    "large": "dragons/Krampus_Dragon_large.webp"
+  },
+  "Kringle_Dragon": {
+    "thumb": "dragons/Kringle_Dragon.webp"
+  },
+  "Kroki_Dragon": {
+    "thumb": "dragons/Kroki_Dragon.webp"
+  },
+  "Kwall_Dragon": {
+    "thumb": "dragons/Kwall_Dragon.webp",
+    "large": "dragons/Kwall_Dragon_large.webp"
+  },
+  "Kyanite_Dragon": {
+    "thumb": "dragons/Kyanite_Dragon.webp",
+    "large": "dragons/Kyanite_Dragon_large.webp"
+  },
+  "Kyrken_Dragon": {
+    "thumb": "dragons/Kyrken_Dragon.webp",
+    "large": "dragons/Kyrken_Dragon_large.webp"
+  },
+  "Labradorite_Dragon": {
+    "thumb": "dragons/Labradorite_Dragon.webp"
+  },
+  "Lace_Dragon": {
+    "thumb": "dragons/Lace_Dragon.webp",
+    "large": "dragons/Lace_Dragon_large.webp"
+  },
+  "Lacewing_Dragon": {
+    "thumb": "dragons/Lacewing_Dragon.webp"
+  },
+  "Lacuna_Dragon": {
+    "thumb": "dragons/Lacuna_Dragon.webp"
+  },
+  "Lageto_Dragon": {
+    "thumb": "dragons/Lageto_Dragon.webp",
+    "large": "dragons/Lageto_Dragon_large.webp"
+  },
+  "Lagoon_Dragon": {
+    "thumb": "dragons/Lagoon_Dragon.webp"
+  },
+  "Lambovian_Dragon": {
+    "thumb": "dragons/Lambovian_Dragon.webp"
+  },
+  "Lapis_Dragon": {
+    "thumb": "dragons/Lapis_Dragon.webp"
+  },
+  "Lava_Dragon": {
+    "thumb": "dragons/Lava_Dragon.webp",
+    "large": "dragons/Lava_Dragon_large.webp"
+  },
+  "Lavaloch_Dragon": {
+    "thumb": "dragons/Lavaloch_Dragon.webp",
+    "large": "dragons/Lavaloch_Dragon_large.webp"
+  },
+  "Lazuli_Dragon": {
+    "thumb": "dragons/Lazuli_Dragon.webp"
+  },
+  "Leaf_Dragon": {
+    "thumb": "dragons/Leaf_Dragon.webp",
+    "large": "dragons/Leaf_Dragon_large.webp"
+  },
+  "Leap_Year_Dragon": {
+    "thumb": "dragons/Leap_Year_Dragon.webp"
+  },
+  "Leathery_Dragon": {
+    "thumb": "dragons/Leathery_Dragon.webp",
+    "large": "dragons/Leathery_Dragon_large.webp"
+  },
+  "Legit_Dragon": {
+    "thumb": "dragons/Legit_Dragon.webp"
+  },
+  "Leleek_Dragon": {
+    "thumb": "dragons/Leleek_Dragon.webp"
+  },
+  "Leonian_Dragon": {
+    "thumb": "dragons/Leonian_Dragon.webp"
+  },
+  "Leviathan_Dragon": {
+    "thumb": "dragons/Leviathan_Dragon.webp",
+    "large": "dragons/Leviathan_Dragon_large.webp"
+  },
+  "Liberty_Dragon": {
+    "thumb": "dragons/Liberty_Dragon.webp",
+    "large": "dragons/Liberty_Dragon_large.webp"
+  },
+  "Libretto_Dragon": {
+    "thumb": "dragons/Libretto_Dragon.webp",
+    "large": "dragons/Libretto_Dragon_large.webp"
+  },
+  "Librian_Dragon": {
+    "thumb": "dragons/Librian_Dragon.webp"
+  },
+  "Lichen_Dragon": {
+    "thumb": "dragons/Lichen_Dragon.webp",
+    "large": "dragons/Lichen_Dragon_large.webp"
+  },
+  "Light_Dragon": {
+    "thumb": "dragons/Light_Dragon.webp",
+    "large": "dragons/Light_Dragon_large.webp"
+  },
+  "Light_Rift_Dragon": {
+    "thumb": "dragons/Light_Rift_Dragon.webp",
+    "large": "dragons/Light_Rift_Dragon_large.webp"
+  },
+  "Lightmare_Dragon": {
+    "thumb": "dragons/Lightmare_Dragon.webp",
+    "large": "dragons/Lightmare_Dragon_large.webp"
+  },
+  "Lightmatter_Dragon": {
+    "thumb": "dragons/Lightmatter_Dragon.webp"
+  },
+  "Lightning_Dragon": {
+    "thumb": "dragons/Lightning_Dragon.webp"
+  },
+  "Lightning_Rift_Dragon": {
+    "thumb": "dragons/Lightning_Rift_Dragon.webp"
+  },
+  "Lilypond_Dragon": {
+    "thumb": "dragons/Lilypond_Dragon.webp",
+    "large": "dragons/Lilypond_Dragon_large.webp"
+  },
+  "Limulimu_Dragon": {
+    "thumb": "dragons/Limulimu_Dragon.webp",
+    "large": "dragons/Limulimu_Dragon_large.webp"
+  },
+  "Liveloch_Dragon": {
+    "thumb": "dragons/Liveloch_Dragon.webp",
+    "large": "dragons/Liveloch_Dragon_large.webp"
+  },
+  "Lodestone_Dragon": {
+    "thumb": "dragons/Lodestone_Dragon.webp",
+    "large": "dragons/Lodestone_Dragon_large.webp"
+  },
+  "Lokilure_Dragon": {
+    "thumb": "dragons/Lokilure_Dragon.webp",
+    "large": "dragons/Lokilure_Dragon_large.webp"
+  },
+  "Longcicle_Dragon": {
+    "thumb": "dragons/Longcicle_Dragon.webp",
+    "large": "dragons/Longcicle_Dragon_large.webp"
+  },
+  "Loot_Dragon": {
+    "thumb": "dragons/Loot_Dragon.webp"
+  },
+  "Loptr_Dragon": {
+    "thumb": "dragons/Loptr_Dragon.webp",
+    "large": "dragons/Loptr_Dragon_large.webp"
+  },
+  "Lotus_Dragon": {
+    "thumb": "dragons/Lotus_Dragon.webp"
+  },
+  "Love_Dragon": {
+    "thumb": "dragons/Love_Dragon.webp",
+    "large": "dragons/Love_Dragon_large.webp"
+  },
+  "Lovesick_Dragon": {
+    "thumb": "dragons/Lovesick_Dragon.webp"
+  },
+  "Lovey_Dragon": {
+    "thumb": "dragons/Lovey_Dragon.webp"
+  },
+  "Loveydovey_Dragon": {
+    "thumb": "dragons/Loveydovey_Dragon.webp",
+    "large": "dragons/Loveydovey_Dragon_large.webp"
+  },
+  "Lovonone_Dragon": {
+    "thumb": "dragons/Lovonone_Dragon.webp",
+    "large": "dragons/Lovonone_Dragon_large.webp"
+  },
+  "Lucee_Dragon": {
+    "thumb": "dragons/Lucee_Dragon.webp"
+  },
+  "Luciflora_Dragon": {
+    "thumb": "dragons/Luciflora_Dragon.webp",
+    "large": "dragons/Luciflora_Dragon_large.webp"
+  },
+  "Luck_Dragon": {
+    "thumb": "dragons/Luck_Dragon.webp",
+    "large": "dragons/Luck_Dragon_large.webp"
+  },
+  "Lullaby_Dragon": {
+    "thumb": "dragons/Lullaby_Dragon.webp"
+  },
+  "Lumineux_Dragon": {
+    "thumb": "dragons/Lumineux_Dragon.webp"
+  },
+  "Luminous_Dragon": {
+    "thumb": "dragons/Luminous_Dragon.webp"
+  },
+  "Lunar_Eclipse_Dragon": {
+    "thumb": "dragons/Lunar_Eclipse_Dragon.webp"
+  },
+  "Lunis_Dragon": {
+    "thumb": "dragons/Lunis_Dragon.webp"
+  },
+  "Lunk_Dragon": {
+    "thumb": "dragons/Lunk_Dragon.webp"
+  },
+  "Lycan_Dragon": {
+    "thumb": "dragons/Lycan_Dragon.webp",
+    "large": "dragons/Lycan_Dragon_large.webp"
+  },
+  "Lyuba_Dragon": {
+    "thumb": "dragons/Lyuba_Dragon.webp"
+  },
+  "Macabre_Dragon": {
+    "thumb": "dragons/Macabre_Dragon.webp"
+  },
+  "Machina_Dragon": {
+    "thumb": "dragons/Machina_Dragon.webp"
+  },
+  "Maelstrom_Dragon": {
+    "thumb": "dragons/Maelstrom_Dragon.webp"
+  },
+  "Magma_Dragon": {
+    "thumb": "dragons/Magma_Dragon.webp"
+  },
+  "Magnetic_Dragon": {
+    "thumb": "dragons/Magnetic_Dragon.webp"
+  },
+  "Magni_Dragon": {
+    "thumb": "dragons/Magni_Dragon.webp",
+    "large": "dragons/Magni_Dragon_large.webp"
+  },
+  "Magnolia_Dragon": {
+    "thumb": "dragons/Magnolia_Dragon.webp"
+  },
+  "Malachite_Dragon": {
+    "thumb": "dragons/Malachite_Dragon.webp"
+  },
+  "Malefice_Dragon": {
+    "thumb": "dragons/Malefice_Dragon.webp"
+  },
+  "Manomano_Dragon": {
+    "thumb": "dragons/Manomano_Dragon.webp"
+  },
+  "Mantasu_Dragon": {
+    "thumb": "dragons/Mantasu_Dragon.webp"
+  },
+  "Maracas_Dragon": {
+    "thumb": "dragons/Maracas_Dragon.webp"
+  },
+  "Marbletail_Dragon": {
+    "thumb": "dragons/Marbletail_Dragon.webp"
+  },
+  "Margento_Dragon": {
+    "thumb": "dragons/Margento_Dragon.webp",
+    "large": "dragons/Margento_Dragon_large.webp"
+  },
+  "Masque_Dragon": {
+    "thumb": "dragons/Masque_Dragon.webp"
+  },
+  "Maw_Dragon": {
+    "thumb": "dragons/Maw_Dragon.webp"
+  },
+  "Maze_Dragon": {
+    "thumb": "dragons/Maze_Dragon.webp"
+  },
+  "Meadow_Dragon": {
+    "thumb": "dragons/Meadow_Dragon.webp",
+    "large": "dragons/Meadow_Dragon_large.webp"
+  },
+  "Melancholy_Dragon": {
+    "thumb": "dragons/Melancholy_Dragon.webp"
+  },
+  "Melovine_Dragon": {
+    "thumb": "dragons/Melovine_Dragon.webp"
+  },
+  "Mesmer_Dragon": {
+    "thumb": "dragons/Mesmer_Dragon.webp"
+  },
+  "Mesmerus_Dragon": {
+    "thumb": "dragons/Mesmerus_Dragon.webp",
+    "large": "dragons/Mesmerus_Dragon_large.webp"
+  },
+  "Mesolite_Dragon": {
+    "thumb": "dragons/Mesolite_Dragon.webp",
+    "large": "dragons/Mesolite_Dragon_large.webp"
+  },
+  "Metal_Dragon": {
+    "thumb": "dragons/Metal_Dragon.webp"
+  },
+  "Metal_Rift_Dragon": {
+    "thumb": "dragons/Metal_Rift_Dragon.webp"
+  },
+  "Meteor_Dragon": {
+    "thumb": "dragons/Meteor_Dragon.webp"
+  },
+  "Miasma_Dragon": {
+    "thumb": "dragons/Miasma_Dragon.webp"
+  },
+  "Midday_Dragon": {
+    "thumb": "dragons/Midday_Dragon.webp",
+    "large": "dragons/Midday_Dragon_large.webp"
+  },
+  "Midnight_Dragon": {
+    "thumb": "dragons/Midnight_Dragon.webp",
+    "large": "dragons/Midnight_Dragon_large.webp"
+  },
+  "Mimicake_Dragon": {
+    "thumb": "dragons/Mimicake_Dragon.webp"
+  },
+  "Minchi_Dragon": {
+    "thumb": "dragons/Minchi_Dragon.webp"
+  },
+  "Mine_Dragon": {
+    "thumb": "dragons/Mine_Dragon.webp"
+  },
+  "Mirage_Dragon": {
+    "thumb": "dragons/Mirage_Dragon.webp",
+    "large": "dragons/Mirage_Dragon_large.webp"
+  },
+  "Mirhor_Dragon": {
+    "thumb": "dragons/Mirhor_Dragon.webp",
+    "large": "dragons/Mirhor_Dragon_large.webp"
+  },
+  "Mirror_Dragon": {
+    "thumb": "dragons/Mirror_Dragon.webp"
+  },
+  "Misfortune_Dragon": {
+    "thumb": "dragons/Misfortune_Dragon.webp",
+    "large": "dragons/Misfortune_Dragon_large.webp"
+  },
+  "Mistletoe_Dragon": {
+    "thumb": "dragons/Mistletoe_Dragon.webp",
+    "large": "dragons/Mistletoe_Dragon_large.webp"
+  },
+  "Molten_Dragon": {
+    "thumb": "dragons/Molten_Dragon.webp"
+  },
+  "Monolith_1_Dragon": {
+    "thumb": "dragons/Monolith_1_Dragon.webp",
+    "large": "dragons/Monolith_1_Dragon_large.webp"
+  },
+  "Monolith_2_Dragon": {
+    "thumb": "dragons/Monolith_2_Dragon.webp"
+  },
+  "Monolith_3_Dragon": {
+    "thumb": "dragons/Monolith_3_Dragon.webp",
+    "large": "dragons/Monolith_3_Dragon_large.webp"
+  },
+  "Monolith_4_Dragon": {
+    "thumb": "dragons/Monolith_4_Dragon.webp",
+    "large": "dragons/Monolith_4_Dragon_large.webp"
+  },
+  "Monolith_5_Dragon": {
+    "thumb": "dragons/Monolith_5_Dragon.webp",
+    "large": "dragons/Monolith_5_Dragon_large.webp"
+  },
+  "Monolith_6_Dragon": {
+    "thumb": "dragons/Monolith_6_Dragon.webp"
+  },
+  "Monolith_7_Dragon": {
+    "thumb": "dragons/Monolith_7_Dragon.webp",
+    "large": "dragons/Monolith_7_Dragon_large.webp"
+  },
+  "Monte_Dragon": {
+    "thumb": "dragons/Monte_Dragon.webp"
+  },
+  "Moon_Dragon": {
+    "thumb": "dragons/Moon_Dragon.webp"
+  },
+  "Moonstruck_Dragon": {
+    "thumb": "dragons/Moonstruck_Dragon.webp"
+  },
+  "Moppey_Dragon": {
+    "thumb": "dragons/Moppey_Dragon.webp",
+    "large": "dragons/Moppey_Dragon_large.webp"
+  },
+  "Moriante_Dragon": {
+    "thumb": "dragons/Moriante_Dragon.webp"
+  },
+  "Morphimagus_Dragon": {
+    "thumb": "dragons/Morphimagus_Dragon.webp"
+  },
+  "Morpho_Dragon": {
+    "thumb": "dragons/Morpho_Dragon.webp"
+  },
+  "Morrax_Dragon": {
+    "thumb": "dragons/Morrax_Dragon.webp",
+    "large": "dragons/Morrax_Dragon_large.webp"
+  },
+  "Moss_Dragon": {
+    "thumb": "dragons/Moss_Dragon.webp",
+    "large": "dragons/Moss_Dragon_large.webp"
+  },
+  "Mosser_Dragon": {
+    "thumb": "dragons/Mosser_Dragon.webp"
+  },
+  "Motley_Dragon": {
+    "thumb": "dragons/Motley_Dragon.webp"
+  },
+  "Mountain_Dragon": {
+    "thumb": "dragons/Mountain_Dragon.webp"
+  },
+  "Mountain_Sun_Dragon": {
+    "thumb": "dragons/Mountain_Sun_Dragon.webp"
+  },
+  "Mud_Dragon": {
+    "thumb": "dragons/Mud_Dragon.webp",
+    "large": "dragons/Mud_Dragon_large.webp"
+  },
+  "Murano_Dragon": {
+    "thumb": "dragons/Murano_Dragon.webp"
+  },
+  "Muse_Dragon": {
+    "thumb": "dragons/Muse_Dragon.webp",
+    "large": "dragons/Muse_Dragon_large.webp"
+  },
+  "Mushry_Dragon": {
+    "thumb": "dragons/Mushry_Dragon.webp"
+  },
+  "Muspel_Dragon": {
+    "thumb": "dragons/Muspel_Dragon.webp",
+    "large": "dragons/Muspel_Dragon_large.webp"
+  },
+  "Mylio_Dragon": {
+    "thumb": "dragons/Mylio_Dragon.webp"
+  },
+  "Nacre_Dragon": {
+    "thumb": "dragons/Nacre_Dragon.webp"
+  },
+  "Naja_Dragon": {
+    "thumb": "dragons/Naja_Dragon.webp",
+    "large": "dragons/Naja_Dragon_large.webp"
+  },
+  "Narcis_Dragon": {
+    "thumb": "dragons/Narcis_Dragon.webp"
+  },
+  "Nature_Dragon": {
+    "thumb": "dragons/Nature_Dragon.webp"
+  },
+  "Nebula_Dragon": {
+    "thumb": "dragons/Nebula_Dragon.webp"
+  },
+  "Nectar_Dragon": {
+    "thumb": "dragons/Nectar_Dragon.webp"
+  },
+  "Nectavira_Dragon": {
+    "thumb": "dragons/Nectavira_Dragon.webp",
+    "large": "dragons/Nectavira_Dragon_large.webp"
+  },
+  "Neoteric_Dragon": {
+    "thumb": "dragons/Neoteric_Dragon.webp"
+  },
+  "Nesting_Dragon": {
+    "thumb": "dragons/Nesting_Dragon.webp"
+  },
+  "Nether_Dragon": {
+    "thumb": "dragons/Nether_Dragon.webp",
+    "large": "dragons/Nether_Dragon_large.webp"
+  },
+  "Neyvee_Dragon": {
+    "thumb": "dragons/Neyvee_Dragon.webp"
+  },
+  "Niamh_Dragon": {
+    "thumb": "dragons/Niamh_Dragon.webp"
+  },
+  "Nibwhip_Dragon": {
+    "thumb": "dragons/Nibwhip_Dragon.webp",
+    "large": "dragons/Nibwhip_Dragon_large.webp"
+  },
+  "Nightbloom_Dragon": {
+    "thumb": "dragons/Nightbloom_Dragon.webp"
+  },
+  "Nightmare_Dragon": {
+    "thumb": "dragons/Nightmare_Dragon.webp",
+    "large": "dragons/Nightmare_Dragon_large.webp"
+  },
+  "Nightshade_Dragon": {
+    "thumb": "dragons/Nightshade_Dragon.webp"
+  },
+  "Nimbus_Dragon": {
+    "thumb": "dragons/Nimbus_Dragon.webp"
+  },
+  "Nimue_Dragon": {
+    "thumb": "dragons/Nimue_Dragon.webp",
+    "large": "dragons/Nimue_Dragon_large.webp"
+  },
+  "Nomad_Dragon": {
+    "thumb": "dragons/Nomad_Dragon.webp"
+  },
+  "Nomnoter_Dragon": {
+    "thumb": "dragons/Nomnoter_Dragon.webp"
+  },
+  "Nosferatu_Dragon": {
+    "thumb": "dragons/Nosferatu_Dragon.webp"
+  },
+  "Nottub_Dragon": {
+    "thumb": "dragons/Nottub_Dragon.webp"
+  },
+  "Nova_Dragon": {
+    "thumb": "dragons/Nova_Dragon.webp"
+  },
+  "Novem_Dragon": {
+    "thumb": "dragons/Novem_Dragon.webp",
+    "large": "dragons/Novem_Dragon_large.webp"
+  },
+  "Nox_Dragon": {
+    "thumb": "dragons/Nox_Dragon.webp"
+  },
+  "Nubis_Dragon": {
+    "thumb": "dragons/Nubis_Dragon.webp"
+  },
+  "Oaris_Dragon": {
+    "thumb": "dragons/Oaris_Dragon.webp"
+  },
+  "Oasian_Dragon": {
+    "thumb": "dragons/Oasian_Dragon.webp"
+  },
+  "Obsidian_Dragon": {
+    "thumb": "dragons/Obsidian_Dragon.webp"
+  },
+  "Ocular_Dragon": {
+    "thumb": "dragons/Ocular_Dragon.webp"
+  },
+  "Ogre_Dragon": {
+    "thumb": "dragons/Ogre_Dragon.webp",
+    "large": "dragons/Ogre_Dragon_large.webp"
+  },
+  "Okenite_Dragon": {
+    "thumb": "dragons/Okenite_Dragon.webp"
+  },
+  "Om_Dragon": {
+    "thumb": "dragons/Om_Dragon.webp"
+  },
+  "Omen_Dragon": {
+    "thumb": "dragons/Omen_Dragon.webp",
+    "large": "dragons/Omen_Dragon_large.webp"
+  },
+  "Oni_Dragon": {
+    "thumb": "dragons/Oni_Dragon.webp",
+    "large": "dragons/Oni_Dragon_large.webp"
+  },
+  "Onsen_Dragon": {
+    "thumb": "dragons/Onsen_Dragon.webp",
+    "large": "dragons/Onsen_Dragon_large.webp"
+  },
+  "Ooze_Dragon": {
+    "thumb": "dragons/Ooze_Dragon.webp"
+  },
+  "Opal_Dragon": {
+    "thumb": "dragons/Opal_Dragon.webp"
+  },
+  "Opulent_Dragon": {
+    "thumb": "dragons/Opulent_Dragon.webp",
+    "large": "dragons/Opulent_Dragon_large.webp"
+  },
+  "Oracle_Dragon": {
+    "thumb": "dragons/Oracle_Dragon.webp",
+    "large": "dragons/Oracle_Dragon_large.webp"
+  },
+  "Orchid_Dragon": {
+    "thumb": "dragons/Orchid_Dragon.webp"
+  },
+  "Orlena_Dragon": {
+    "thumb": "dragons/Orlena_Dragon.webp"
+  },
+  "Ornamental_Dragon": {
+    "thumb": "dragons/Ornamental_Dragon.webp",
+    "large": "dragons/Ornamental_Dragon_large.webp"
+  },
+  "Ortreat_Dragon": {
+    "thumb": "dragons/Ortreat_Dragon.webp",
+    "large": "dragons/Ortreat_Dragon_large.webp"
+  },
+  "Osteryx_Dragon": {
+    "thumb": "dragons/Osteryx_Dragon.webp",
+    "large": "dragons/Osteryx_Dragon_large.webp"
+  },
+  "Ouroboros_Dragon": {
+    "thumb": "dragons/Ouroboros_Dragon.webp",
+    "large": "dragons/Ouroboros_Dragon_large.webp"
+  },
+  "Outrider_Dragon": {
+    "thumb": "dragons/Outrider_Dragon.webp"
+  },
+  "Outworld_Dragon": {
+    "thumb": "dragons/Outworld_Dragon.webp"
+  },
+  "Ovalith_Dragon": {
+    "thumb": "dragons/Ovalith_Dragon.webp",
+    "large": "dragons/Ovalith_Dragon_large.webp"
+  },
+  "Palladium_Dragon": {
+    "thumb": "dragons/Palladium_Dragon.webp"
+  },
+  "Pangolian_Dragon": {
+    "thumb": "dragons/Pangolian_Dragon.webp"
+  },
+  "Panlong_Dragon": {
+    "thumb": "dragons/Panlong_Dragon.webp"
+  },
+  "Paper_Dragon": {
+    "thumb": "dragons/Paper_Dragon.webp"
+  },
+  "Party_Dragon": {
+    "thumb": "dragons/Party_Dragon.webp",
+    "large": "dragons/Party_Dragon_large.webp"
+  },
+  "Pathfinder_Dragon": {
+    "thumb": "dragons/Pathfinder_Dragon.webp"
+  },
+  "Pavonini_Dragon": {
+    "thumb": "dragons/Pavonini_Dragon.webp"
+  },
+  "Pearl_Dragon": {
+    "thumb": "dragons/Pearl_Dragon.webp",
+    "large": "dragons/Pearl_Dragon_large.webp"
+  },
+  "Pearlescent_Dragon": {
+    "thumb": "dragons/Pearlescent_Dragon.webp"
+  },
+  "Peoni_Dragon": {
+    "thumb": "dragons/Peoni_Dragon.webp"
+  },
+  "Pepper_Dragon": {
+    "thumb": "dragons/Pepper_Dragon.webp"
+  },
+  "Peridot_Dragon": {
+    "thumb": "dragons/Peridot_Dragon.webp",
+    "large": "dragons/Peridot_Dragon_large.webp"
+  },
+  "Permafrost_Dragon": {
+    "thumb": "dragons/Permafrost_Dragon.webp"
+  },
+  "Petunia_Dragon": {
+    "thumb": "dragons/Petunia_Dragon.webp",
+    "large": "dragons/Petunia_Dragon_large.webp"
+  },
+  "Phantom_Dragon": {
+    "thumb": "dragons/Phantom_Dragon.webp"
+  },
+  "Pharaoh_Dragon": {
+    "thumb": "dragons/Pharaoh_Dragon.webp",
+    "large": "dragons/Pharaoh_Dragon_large.webp"
+  },
+  "Pharrox_Dragon": {
+    "thumb": "dragons/Pharrox_Dragon.webp"
+  },
+  "Piggy_Bank_Dragon": {
+    "thumb": "dragons/Piggy_Bank_Dragon.webp"
+  },
+  "Pikeleaf_Dragon": {
+    "thumb": "dragons/Pikeleaf_Dragon.webp",
+    "large": "dragons/Pikeleaf_Dragon_large.webp"
+  },
+  "Pinco_Dragon": {
+    "thumb": "dragons/Pinco_Dragon.webp",
+    "large": "dragons/Pinco_Dragon_large.webp"
+  },
+  "Pisceian_Dragon": {
+    "thumb": "dragons/Pisceian_Dragon.webp",
+    "large": "dragons/Pisceian_Dragon_large.webp"
+  },
+  "Pit_Dragon": {
+    "thumb": "dragons/Pit_Dragon.webp",
+    "large": "dragons/Pit_Dragon_large.webp"
+  },
+  "Pixie_Dragon": {
+    "thumb": "dragons/Pixie_Dragon.webp"
+  },
+  "Plagues_Dragon": {
+    "thumb": "dragons/Plagues_Dragon.webp"
+  },
+  "Plains_Dragon": {
+    "thumb": "dragons/Plains_Dragon.webp"
+  },
+  "Plant_Dragon": {
+    "thumb": "dragons/Plant_Dragon.webp",
+    "large": "dragons/Plant_Dragon_large.webp"
+  },
+  "Plant_Rift_Dragon": {
+    "thumb": "dragons/Plant_Rift_Dragon.webp"
+  },
+  "Plasma_Dragon": {
+    "thumb": "dragons/Plasma_Dragon.webp"
+  },
+  "Plate_Dragon": {
+    "thumb": "dragons/Plate_Dragon.webp",
+    "large": "dragons/Plate_Dragon_large.webp"
+  },
+  "Plateau_Dragon": {
+    "thumb": "dragons/Plateau_Dragon.webp",
+    "large": "dragons/Plateau_Dragon_large.webp"
+  },
+  "Platinum_Dragon": {
+    "thumb": "dragons/Platinum_Dragon.webp"
+  },
+  "Plumewing_Dragon": {
+    "thumb": "dragons/Plumewing_Dragon.webp"
+  },
+  "Plumpkin_Dragon": {
+    "thumb": "dragons/Plumpkin_Dragon.webp"
+  },
+  "Poison_Dragon": {
+    "thumb": "dragons/Poison_Dragon.webp",
+    "large": "dragons/Poison_Dragon_large.webp"
+  },
+  "Polarian_Dragon": {
+    "thumb": "dragons/Polarian_Dragon.webp"
+  },
+  "Polarus_Dragon": {
+    "thumb": "dragons/Polarus_Dragon.webp",
+    "large": "dragons/Polarus_Dragon_large.webp"
+  },
+  "Pollen_Dragon": {
+    "thumb": "dragons/Pollen_Dragon.webp"
+  },
+  "Pollenizer_Dragon": {
+    "thumb": "dragons/Pollenizer_Dragon.webp"
+  },
+  "Pond_Dragon": {
+    "thumb": "dragons/Pond_Dragon.webp"
+  },
+  "Ponkipong_Dragon": {
+    "thumb": "dragons/Ponkipong_Dragon.webp",
+    "large": "dragons/Ponkipong_Dragon_large.webp"
+  },
+  "Porcelain_Dragon": {
+    "thumb": "dragons/Porcelain_Dragon.webp",
+    "large": "dragons/Porcelain_Dragon_large.webp"
+  },
+  "Portent_Dragon": {
+    "thumb": "dragons/Portent_Dragon.webp"
+  },
+  "Poshwing_Dragon": {
+    "thumb": "dragons/Poshwing_Dragon.webp"
+  },
+  "Pouke_Dragon": {
+    "thumb": "dragons/Pouke_Dragon.webp"
+  },
+  "Prestige_Dragon": {
+    "thumb": "dragons/Prestige_Dragon.webp",
+    "large": "dragons/Prestige_Dragon_large.webp"
+  },
+  "Prestina_Dragon": {
+    "thumb": "dragons/Prestina_Dragon.webp",
+    "large": "dragons/Prestina_Dragon_large.webp"
+  },
+  "Pricklefluff_Dragon": {
+    "thumb": "dragons/Pricklefluff_Dragon.webp"
+  },
+  "Primal_Hidden_Bolt_Dragon": {
+    "thumb": "dragons/Primal_Hidden_Bolt_Dragon.webp",
+    "large": "dragons/Primal_Hidden_Bolt_Dragon_large.webp"
+  },
+  "Primal_Mountain_Sun_Dragon": {
+    "thumb": "dragons/Primal_Mountain_Sun_Dragon.webp",
+    "large": "dragons/Primal_Mountain_Sun_Dragon_large.webp"
+  },
+  "Prism_Dragon": {
+    "thumb": "dragons/Prism_Dragon.webp",
+    "large": "dragons/Prism_Dragon_large.webp"
+  },
+  "Procyon_Dragon": {
+    "thumb": "dragons/Procyon_Dragon.webp",
+    "large": "dragons/Procyon_Dragon_large.webp"
+  },
+  "Professo_Dragon": {
+    "thumb": "dragons/Professo_Dragon.webp"
+  },
+  "Promethium_Dragon": {
+    "thumb": "dragons/Promethium_Dragon.webp"
+  },
+  "Protegg_Dragon": {
+    "thumb": "dragons/Protegg_Dragon.webp",
+    "large": "dragons/Protegg_Dragon_large.webp"
+  },
+  "Psyche_Dragon": {
+    "thumb": "dragons/Psyche_Dragon.webp"
+  },
+  "Puffles_Dragon": {
+    "thumb": "dragons/Puffles_Dragon.webp",
+    "large": "dragons/Puffles_Dragon_large.webp"
+  },
+  "Punk_Dragon": {
+    "thumb": "dragons/Punk_Dragon.webp"
+  },
+  "Pyrite_Dragon": {
+    "thumb": "dragons/Pyrite_Dragon.webp",
+    "large": "dragons/Pyrite_Dragon_large.webp"
+  },
+  "Pyros_Glacius_Dragon": {
+    "thumb": "dragons/Pyros_Glacius_Dragon.webp"
+  },
+  "Quaa_Dragon": {
+    "thumb": "dragons/Quaa_Dragon.webp"
+  },
+  "Quadruple_Leap_Year_Dragon": {
+    "thumb": "dragons/Quadruple_Leap_Year_Dragon.webp",
+    "large": "dragons/Quadruple_Leap_Year_Dragon_large.webp"
+  },
+  "Quake_Dragon": {
+    "thumb": "dragons/Quake_Dragon.webp"
+  },
+  "Quamera_Dragon": {
+    "thumb": "dragons/Quamera_Dragon.webp",
+    "large": "dragons/Quamera_Dragon_large.webp"
+  },
+  "Quantum_Dragon": {
+    "thumb": "dragons/Quantum_Dragon.webp"
+  },
+  "Quartz_Dragon": {
+    "thumb": "dragons/Quartz_Dragon.webp"
+  },
+  "Quicksand_Dragon": {
+    "thumb": "dragons/Quicksand_Dragon.webp"
+  },
+  "Quicksilver_Dragon": {
+    "thumb": "dragons/Quicksilver_Dragon.webp"
+  },
+  "Quintessence_Dragon": {
+    "thumb": "dragons/Quintessence_Dragon.webp"
+  },
+  "Radiant_Dragon": {
+    "thumb": "dragons/Radiant_Dragon.webp"
+  },
+  "Ragnarok_Dragon": {
+    "thumb": "dragons/Ragnarok_Dragon.webp",
+    "large": "dragons/Ragnarok_Dragon_large.webp"
+  },
+  "Rain_Dragon": {
+    "thumb": "dragons/Rain_Dragon.webp"
+  },
+  "Rainbow_Dragon": {
+    "thumb": "dragons/Rainbow_Dragon.webp"
+  },
+  "Rayleian_Dragon": {
+    "thumb": "dragons/Rayleian_Dragon.webp"
+  },
+  "Razortail_Dragon": {
+    "thumb": "dragons/Razortail_Dragon.webp"
+  },
+  "Razzle_Dragon": {
+    "thumb": "dragons/Razzle_Dragon.webp"
+  },
+  "Reaper_Dragon": {
+    "thumb": "dragons/Reaper_Dragon.webp"
+  },
+  "Redbeard_Dragon": {
+    "thumb": "dragons/Redbeard_Dragon.webp"
+  },
+  "Redbelly_Dragon": {
+    "thumb": "dragons/Redbelly_Dragon.webp",
+    "large": "dragons/Redbelly_Dragon_large.webp"
+  },
+  "Redfrill_Dragon": {
+    "thumb": "dragons/Redfrill_Dragon.webp",
+    "large": "dragons/Redfrill_Dragon_large.webp"
+  },
+  "Regal_Dragon": {
+    "thumb": "dragons/Regal_Dragon.webp",
+    "large": "dragons/Regal_Dragon_large.webp"
+  },
+  "Regift_Dragon": {
+    "thumb": "dragons/Regift_Dragon.webp",
+    "large": "dragons/Regift_Dragon_large.webp"
+  },
+  "Reindeer_Dragon": {
+    "thumb": "dragons/Reindeer_Dragon.webp"
+  },
+  "Reminiscence_Dragon": {
+    "thumb": "dragons/Reminiscence_Dragon.webp",
+    "large": "dragons/Reminiscence_Dragon_large.webp"
+  },
+  "Rhinotorch_Dragon": {
+    "thumb": "dragons/Rhinotorch_Dragon.webp"
+  },
+  "Ribbon_Dragon": {
+    "thumb": "dragons/Ribbon_Dragon.webp",
+    "large": "dragons/Ribbon_Dragon_large.webp"
+  },
+  "Rigel_Dragon": {
+    "thumb": "dragons/Rigel_Dragon.webp"
+  },
+  "Righteous_Dragon": {
+    "thumb": "dragons/Righteous_Dragon.webp",
+    "large": "dragons/Righteous_Dragon_large.webp"
+  },
+  "Riptide_Dragon": {
+    "thumb": "dragons/Riptide_Dragon.webp",
+    "large": "dragons/Riptide_Dragon_large.webp"
+  },
+  "River_Dragon": {
+    "thumb": "dragons/River_Dragon.webp",
+    "large": "dragons/River_Dragon_large.webp"
+  },
+  "Root_Dragon": {
+    "thumb": "dragons/Root_Dragon.webp"
+  },
+  "Rootwyrm_Dragon": {
+    "thumb": "dragons/Rootwyrm_Dragon.webp"
+  },
+  "Rooty_Dragon": {
+    "thumb": "dragons/Rooty_Dragon.webp"
+  },
+  "Rose_Dragon": {
+    "thumb": "dragons/Rose_Dragon.webp",
+    "large": "dragons/Rose_Dragon_large.webp"
+  },
+  "Rosebud_Dragon": {
+    "thumb": "dragons/Rosebud_Dragon.webp"
+  },
+  "Rosegold_Dragon": {
+    "thumb": "dragons/Rosegold_Dragon.webp"
+  },
+  "Rotblossom_Dragon": {
+    "thumb": "dragons/Rotblossom_Dragon.webp"
+  },
+  "Rubrum_Dragon": {
+    "thumb": "dragons/Rubrum_Dragon.webp"
+  },
+  "Ruby_Dragon": {
+    "thumb": "dragons/Ruby_Dragon.webp",
+    "large": "dragons/Ruby_Dragon_large.webp"
+  },
+  "Ruckus_Dragon": {
+    "thumb": "dragons/Ruckus_Dragon.webp"
+  },
+  "Ruin_Dragon": {
+    "thumb": "dragons/Ruin_Dragon.webp"
+  },
+  "Rust_Dragon": {
+    "thumb": "dragons/Rust_Dragon.webp"
+  },
+  "Saccharine_Dragon": {
+    "thumb": "dragons/Saccharine_Dragon.webp"
+  },
+  "Sagittarian_Dragon": {
+    "thumb": "dragons/Sagittarian_Dragon.webp"
+  },
+  "Saharus_Dragon": {
+    "thumb": "dragons/Saharus_Dragon.webp",
+    "large": "dragons/Saharus_Dragon_large.webp"
+  },
+  "Sailback_Dragon": {
+    "thumb": "dragons/Sailback_Dragon.webp",
+    "large": "dragons/Sailback_Dragon_large.webp"
+  },
+  "Sakura_Dragon": {
+    "thumb": "dragons/Sakura_Dragon.webp"
+  },
+  "Salamander_Dragon": {
+    "thumb": "dragons/Salamander_Dragon.webp",
+    "large": "dragons/Salamander_Dragon_large.webp"
+  },
+  "Sand_Dragon": {
+    "thumb": "dragons/Sand_Dragon.webp",
+    "large": "dragons/Sand_Dragon_large.webp"
+  },
+  "Sandscale_Dragon": {
+    "thumb": "dragons/Sandscale_Dragon.webp",
+    "large": "dragons/Sandscale_Dragon_large.webp"
+  },
+  "Sandshifter_Dragon": {
+    "thumb": "dragons/Sandshifter_Dragon.webp"
+  },
+  "Sandstorm_Dragon": {
+    "thumb": "dragons/Sandstorm_Dragon.webp"
+  },
+  "Sanguinite_Dragon": {
+    "thumb": "dragons/Sanguinite_Dragon.webp",
+    "large": "dragons/Sanguinite_Dragon_large.webp"
+  },
+  "Sapphire_Dragon": {
+    "thumb": "dragons/Sapphire_Dragon.webp"
+  },
+  "Satin_Dragon": {
+    "thumb": "dragons/Satin_Dragon.webp"
+  },
+  "Scarab_Dragon": {
+    "thumb": "dragons/Scarab_Dragon.webp"
+  },
+  "Scorch_Dragon": {
+    "thumb": "dragons/Scorch_Dragon.webp"
+  },
+  "Scoria_Dragon": {
+    "thumb": "dragons/Scoria_Dragon.webp"
+  },
+  "Scorn_Dragon": {
+    "thumb": "dragons/Scorn_Dragon.webp"
+  },
+  "Scorpionian_Dragon": {
+    "thumb": "dragons/Scorpionian_Dragon.webp",
+    "large": "dragons/Scorpionian_Dragon_large.webp"
+  },
+  "Scourge_Dragon": {
+    "thumb": "dragons/Scourge_Dragon.webp",
+    "large": "dragons/Scourge_Dragon_large.webp"
+  },
+  "Scout_Dragon": {
+    "thumb": "dragons/Scout_Dragon.webp"
+  },
+  "Scribe_Dragon": {
+    "thumb": "dragons/Scribe_Dragon.webp",
+    "large": "dragons/Scribe_Dragon_large.webp"
+  },
+  "Scrubby_Dragon": {
+    "thumb": "dragons/Scrubby_Dragon.webp"
+  },
+  "Scryer_Dragon": {
+    "thumb": "dragons/Scryer_Dragon.webp"
+  },
+  "Scuttle_Dragon": {
+    "thumb": "dragons/Scuttle_Dragon.webp"
+  },
+  "Sea_Angel_Dragon": {
+    "thumb": "dragons/Sea_Angel_Dragon.webp"
+  },
+  "Sea_Shanty_Dragon": {
+    "thumb": "dragons/Sea_Shanty_Dragon.webp",
+    "large": "dragons/Sea_Shanty_Dragon_large.webp"
+  },
+  "Seasonal_Dragon": {
+    "thumb": "dragons/Seasonal_Dragon.webp"
+  },
+  "Seaweed_Dragon": {
+    "thumb": "dragons/Seaweed_Dragon.webp"
+  },
+  "Seed_Dragon": {
+    "thumb": "dragons/Seed_Dragon.webp",
+    "large": "dragons/Seed_Dragon_large.webp"
+  },
+  "Seraph_Dragon": {
+    "thumb": "dragons/Seraph_Dragon.webp",
+    "large": "dragons/Seraph_Dragon_large.webp"
+  },
+  "Serenity_Dragon": {
+    "thumb": "dragons/Serenity_Dragon.webp",
+    "large": "dragons/Serenity_Dragon_large.webp"
+  },
+  "Serket_Dragon": {
+    "thumb": "dragons/Serket_Dragon.webp"
+  },
+  "Shackle_Dragon": {
+    "thumb": "dragons/Shackle_Dragon.webp",
+    "large": "dragons/Shackle_Dragon_large.webp"
+  },
+  "Shadow_Dragon": {
+    "thumb": "dragons/Shadow_Dragon.webp"
+  },
+  "Shadowflash_Dragon": {
+    "thumb": "dragons/Shadowflash_Dragon.webp"
+  },
+  "Shaper_Dragon": {
+    "thumb": "dragons/Shaper_Dragon.webp"
+  },
+  "Shelly_Dragon": {
+    "thumb": "dragons/Shelly_Dragon.webp",
+    "large": "dragons/Shelly_Dragon_large.webp"
+  },
+  "Shield_Dragon": {
+    "thumb": "dragons/Shield_Dragon.webp"
+  },
+  "Shimmer_Dragon": {
+    "thumb": "dragons/Shimmer_Dragon.webp"
+  },
+  "Shining_Dragon": {
+    "thumb": "dragons/Shining_Dragon.webp"
+  },
+  "Shiver_Dragon": {
+    "thumb": "dragons/Shiver_Dragon.webp",
+    "large": "dragons/Shiver_Dragon_large.webp"
+  },
+  "Shockproof_Dragon": {
+    "thumb": "dragons/Shockproof_Dragon.webp"
+  },
+  "Shy_Dragon": {
+    "thumb": "dragons/Shy_Dragon.webp",
+    "large": "dragons/Shy_Dragon_large.webp"
+  },
+  "Silver_Dragon": {
+    "thumb": "dragons/Silver_Dragon.webp"
+  },
+  "Silver_Olympus_Dragon": {
+    "thumb": "dragons/Silver_Olympus_Dragon.webp"
+  },
+  "Silverline_Dragon": {
+    "thumb": "dragons/Silverline_Dragon.webp",
+    "large": "dragons/Silverline_Dragon_large.webp"
+  },
+  "Singularity_Dragon": {
+    "thumb": "dragons/Singularity_Dragon.webp"
+  },
+  "Sinking_Dragon": {
+    "thumb": "dragons/Sinking_Dragon.webp"
+  },
+  "Sipho_Dragon": {
+    "thumb": "dragons/Sipho_Dragon.webp",
+    "large": "dragons/Sipho_Dragon_large.webp"
+  },
+  "Sleighbell_Dragon": {
+    "thumb": "dragons/Sleighbell_Dragon.webp"
+  },
+  "Smigi_Dragon": {
+    "thumb": "dragons/Smigi_Dragon.webp"
+  },
+  "Smitten_Dragon": {
+    "thumb": "dragons/Smitten_Dragon.webp"
+  },
+  "Smoke_Dragon": {
+    "thumb": "dragons/Smoke_Dragon.webp"
+  },
+  "Smolder_Dragon": {
+    "thumb": "dragons/Smolder_Dragon.webp"
+  },
+  "Smoothie_Dragon": {
+    "thumb": "dragons/Smoothie_Dragon.webp",
+    "large": "dragons/Smoothie_Dragon_large.webp"
+  },
+  "Smoulderbrush_Dragon": {
+    "thumb": "dragons/Smoulderbrush_Dragon.webp",
+    "large": "dragons/Smoulderbrush_Dragon_large.webp"
+  },
+  "Snapper_Dragon": {
+    "thumb": "dragons/Snapper_Dragon.webp"
+  },
+  "Snapsnap_Dragon": {
+    "thumb": "dragons/Snapsnap_Dragon.webp",
+    "large": "dragons/Snapsnap_Dragon_large.webp"
+  },
+  "Snootroot_Dragon": {
+    "thumb": "dragons/Snootroot_Dragon.webp"
+  },
+  "Snooz_Dragon": {
+    "thumb": "dragons/Snooz_Dragon.webp"
+  },
+  "Snopaw_Dragon": {
+    "thumb": "dragons/Snopaw_Dragon.webp",
+    "large": "dragons/Snopaw_Dragon_large.webp"
+  },
+  "Snow_Dragon": {
+    "thumb": "dragons/Snow_Dragon.webp"
+  },
+  "Snowball_Dragon": {
+    "thumb": "dragons/Snowball_Dragon.webp"
+  },
+  "Snowbrush_Dragon": {
+    "thumb": "dragons/Snowbrush_Dragon.webp",
+    "large": "dragons/Snowbrush_Dragon_large.webp"
+  },
+  "Snowdrop_Dragon": {
+    "thumb": "dragons/Snowdrop_Dragon.webp",
+    "large": "dragons/Snowdrop_Dragon_large.webp"
+  },
+  "Snowflake_1_Dragon": {
+    "thumb": "dragons/Snowflake_1_Dragon.webp"
+  },
+  "Snowflake_2_Dragon": {
+    "thumb": "dragons/Snowflake_2_Dragon.webp"
+  },
+  "Snowflake_3_Dragon": {
+    "thumb": "dragons/Snowflake_3_Dragon.webp"
+  },
+  "Snowflake_4_Dragon": {
+    "thumb": "dragons/Snowflake_4_Dragon.webp"
+  },
+  "Snowflake_5_Dragon": {
+    "thumb": "dragons/Snowflake_5_Dragon.webp",
+    "large": "dragons/Snowflake_5_Dragon_large.webp"
+  },
+  "Snowflake_6_Dragon": {
+    "thumb": "dragons/Snowflake_6_Dragon.webp"
+  },
+  "Snowflake_7_Dragon": {
+    "thumb": "dragons/Snowflake_7_Dragon.webp"
+  },
+  "Snowpocalypse_Dragon": {
+    "thumb": "dragons/Snowpocalypse_Dragon.webp"
+  },
+  "Snowsquall_Dragon": {
+    "thumb": "dragons/Snowsquall_Dragon.webp"
+  },
+  "Snowy_Bronze_Dragon": {
+    "thumb": "dragons/Snowy_Bronze_Dragon.webp"
+  },
+  "Snowy_Gold_Dragon": {
+    "thumb": "dragons/Snowy_Gold_Dragon.webp"
+  },
+  "Snowy_Silver_Dragon": {
+    "thumb": "dragons/Snowy_Silver_Dragon.webp"
+  },
+  "Sobek_Dragon": {
+    "thumb": "dragons/Sobek_Dragon.webp",
+    "large": "dragons/Sobek_Dragon_large.webp"
+  },
+  "Solar_Eclipse_Dragon": {
+    "thumb": "dragons/Solar_Eclipse_Dragon.webp"
+  },
+  "Solarflare_Dragon": {
+    "thumb": "dragons/Solarflare_Dragon.webp"
+  },
+  "Solary_Dragon": {
+    "thumb": "dragons/Solary_Dragon.webp"
+  },
+  "Solis_Dragon": {
+    "thumb": "dragons/Solis_Dragon.webp"
+  },
+  "Solstice_Dragon": {
+    "thumb": "dragons/Solstice_Dragon.webp"
+  },
+  "Somnig_Dragon": {
+    "thumb": "dragons/Somnig_Dragon.webp",
+    "large": "dragons/Somnig_Dragon_large.webp"
+  },
+  "Sonic_Dragon": {
+    "thumb": "dragons/Sonic_Dragon.webp"
+  },
+  "Soot_Dragon": {
+    "thumb": "dragons/Soot_Dragon.webp"
+  },
+  "Sorarian_Dragon": {
+    "thumb": "dragons/Sorarian_Dragon.webp"
+  },
+  "Soriak_Dragon": {
+    "thumb": "dragons/Soriak_Dragon.webp"
+  },
+  "Sourtail_Dragon": {
+    "thumb": "dragons/Sourtail_Dragon.webp"
+  },
+  "Sow_Dragon": {
+    "thumb": "dragons/Sow_Dragon.webp"
+  },
+  "Spark_Dragon": {
+    "thumb": "dragons/Spark_Dragon.webp"
+  },
+  "Sparkles_Dragon": {
+    "thumb": "dragons/Sparkles_Dragon.webp",
+    "large": "dragons/Sparkles_Dragon_large.webp"
+  },
+  "Spectrapod_Dragon": {
+    "thumb": "dragons/Spectrapod_Dragon.webp"
+  },
+  "Spectre_Dragon": {
+    "thumb": "dragons/Spectre_Dragon.webp",
+    "large": "dragons/Spectre_Dragon_large.webp"
+  },
+  "Spelldome_Dragon": {
+    "thumb": "dragons/Spelldome_Dragon.webp",
+    "large": "dragons/Spelldome_Dragon_large.webp"
+  },
+  "Spellmason_Dragon": {
+    "thumb": "dragons/Spellmason_Dragon.webp"
+  },
+  "Spinky_Dragon": {
+    "thumb": "dragons/Spinky_Dragon.webp"
+  },
+  "Spirit_Dragon": {
+    "thumb": "dragons/Spirit_Dragon.webp",
+    "large": "dragons/Spirit_Dragon_large.webp"
+  },
+  "Spirit_Mist_Dragon": {
+    "thumb": "dragons/Spirit_Mist_Dragon.webp"
+  },
+  "Spite_Dragon": {
+    "thumb": "dragons/Spite_Dragon.webp"
+  },
+  "Spooker_Dragon": {
+    "thumb": "dragons/Spooker_Dragon.webp"
+  },
+  "Spore_Dragon": {
+    "thumb": "dragons/Spore_Dragon.webp"
+  },
+  "Spring_Dragon": {
+    "thumb": "dragons/Spring_Dragon.webp",
+    "large": "dragons/Spring_Dragon_large.webp"
+  },
+  "Sprite_Dragon": {
+    "thumb": "dragons/Sprite_Dragon.webp",
+    "large": "dragons/Sprite_Dragon_large.webp"
+  },
+  "Spritely_Dragon": {
+    "thumb": "dragons/Spritely_Dragon.webp"
+  },
+  "Sprout_Dragon": {
+    "thumb": "dragons/Sprout_Dragon.webp"
+  },
+  "Squall_Dragon": {
+    "thumb": "dragons/Squall_Dragon.webp"
+  },
+  "Squish_Dragon": {
+    "thumb": "dragons/Squish_Dragon.webp"
+  },
+  "Stage_Dragon": {
+    "thumb": "dragons/Stage_Dragon.webp"
+  },
+  "Standstone_Dragon": {
+    "thumb": "dragons/Standstone_Dragon.webp"
+  },
+  "Starlight_Dragon": {
+    "thumb": "dragons/Starlight_Dragon.webp"
+  },
+  "Starshine_Dragon": {
+    "thumb": "dragons/Starshine_Dragon.webp"
+  },
+  "Starwing_Dragon": {
+    "thumb": "dragons/Starwing_Dragon.webp"
+  },
+  "Steam_Dragon": {
+    "thumb": "dragons/Steam_Dragon.webp"
+  },
+  "Steel_Dragon": {
+    "thumb": "dragons/Steel_Dragon.webp"
+  },
+  "Stella_Dragon": {
+    "thumb": "dragons/Stella_Dragon.webp"
+  },
+  "Stoneheart_Dragon": {
+    "thumb": "dragons/Stoneheart_Dragon.webp"
+  },
+  "Stoneshell_Dragon": {
+    "thumb": "dragons/Stoneshell_Dragon.webp"
+  },
+  "Storm_Dragon": {
+    "thumb": "dragons/Storm_Dragon.webp"
+  },
+  "Stygian_Dragon": {
+    "thumb": "dragons/Stygian_Dragon.webp"
+  },
+  "Subterranean_Dragon": {
+    "thumb": "dragons/Subterranean_Dragon.webp"
+  },
+  "Sugarmitten_Dragon": {
+    "thumb": "dragons/Sugarmitten_Dragon.webp"
+  },
+  "Sugarplum_Dragon": {
+    "thumb": "dragons/Sugarplum_Dragon.webp",
+    "large": "dragons/Sugarplum_Dragon_large.webp"
+  },
+  "Sulfur_Dragon": {
+    "thumb": "dragons/Sulfur_Dragon.webp"
+  },
+  "Sumi_Dragon": {
+    "thumb": "dragons/Sumi_Dragon.webp"
+  },
+  "Summer_Dragon": {
+    "thumb": "dragons/Summer_Dragon.webp",
+    "large": "dragons/Summer_Dragon_large.webp"
+  },
+  "Sun_Dragon": {
+    "thumb": "dragons/Sun_Dragon.webp"
+  },
+  "Sungazer_Dragon": {
+    "thumb": "dragons/Sungazer_Dragon.webp",
+    "large": "dragons/Sungazer_Dragon_large.webp"
+  },
+  "Sunscorch_Dragon": {
+    "thumb": "dragons/Sunscorch_Dragon.webp"
+  },
+  "Sunstruck_Dragon": {
+    "thumb": "dragons/Sunstruck_Dragon.webp",
+    "large": "dragons/Sunstruck_Dragon_large.webp"
+  },
+  "Surge_Dragon": {
+    "thumb": "dragons/Surge_Dragon.webp"
+  },
+  "Surprise_Dragon": {
+    "thumb": "dragons/Surprise_Dragon.webp"
+  },
+  "Swallowtail_Dragon": {
+    "thumb": "dragons/Swallowtail_Dragon.webp"
+  },
+  "Swamp_Dragon": {
+    "thumb": "dragons/Swamp_Dragon.webp"
+  },
+  "Sweetheart_Dragon": {
+    "thumb": "dragons/Sweetheart_Dragon.webp"
+  },
+  "Swiftgrace_Dragon": {
+    "thumb": "dragons/Swiftgrace_Dragon.webp"
+  },
+  "Swirly_Dragon": {
+    "thumb": "dragons/Swirly_Dragon.webp"
+  },
+  "Tansy_Dragon": {
+    "thumb": "dragons/Tansy_Dragon.webp"
+  },
+  "Tartarus_Dragon": {
+    "thumb": "dragons/Tartarus_Dragon.webp",
+    "large": "dragons/Tartarus_Dragon_large.webp"
+  },
+  "Taurian_Dragon": {
+    "thumb": "dragons/Taurian_Dragon.webp",
+    "large": "dragons/Taurian_Dragon_large.webp"
+  },
+  "Tebori_Dragon": {
+    "thumb": "dragons/Tebori_Dragon.webp"
+  },
+  "Techno_Dragon": {
+    "thumb": "dragons/Techno_Dragon.webp"
+  },
+  "Tectonic_Dragon": {
+    "thumb": "dragons/Tectonic_Dragon.webp"
+  },
+  "Teidian_Dragon": {
+    "thumb": "dragons/Teidian_Dragon.webp"
+  },
+  "Tempest_Dragon": {
+    "thumb": "dragons/Tempest_Dragon.webp"
+  },
+  "Teozinte_Dragon": {
+    "thumb": "dragons/Teozinte_Dragon.webp",
+    "large": "dragons/Teozinte_Dragon_large.webp"
+  },
+  "Terracotta_Dragon": {
+    "thumb": "dragons/Terracotta_Dragon.webp"
+  },
+  "Terradiem_Dragon": {
+    "thumb": "dragons/Terradiem_Dragon.webp",
+    "large": "dragons/Terradiem_Dragon_large.webp"
+  },
+  "Tetra_Dragon": {
+    "thumb": "dragons/Tetra_Dragon.webp"
+  },
+  "Thaw_Dragon": {
+    "thumb": "dragons/Thaw_Dragon.webp",
+    "large": "dragons/Thaw_Dragon_large.webp"
+  },
+  "Thicket_Dragon": {
+    "thumb": "dragons/Thicket_Dragon.webp"
+  },
+  "Thistle_Dragon": {
+    "thumb": "dragons/Thistle_Dragon.webp"
+  },
+  "Thorn_Dragon": {
+    "thumb": "dragons/Thorn_Dragon.webp",
+    "large": "dragons/Thorn_Dragon_large.webp"
+  },
+  "Thrasher_Dragon": {
+    "thumb": "dragons/Thrasher_Dragon.webp",
+    "large": "dragons/Thrasher_Dragon_large.webp"
+  },
+  "Thunder_Dragon": {
+    "thumb": "dragons/Thunder_Dragon.webp",
+    "large": "dragons/Thunder_Dragon_large.webp"
+  },
+  "Thunderbird_Dragon": {
+    "thumb": "dragons/Thunderbird_Dragon.webp",
+    "large": "dragons/Thunderbird_Dragon_large.webp"
+  },
+  "Thunderbolt_Dragon": {
+    "thumb": "dragons/Thunderbolt_Dragon.webp"
+  },
+  "Thundersnow_Dragon": {
+    "thumb": "dragons/Thundersnow_Dragon.webp"
+  },
+  "Tickles_Dragon": {
+    "thumb": "dragons/Tickles_Dragon.webp"
+  },
+  "Tidal_Dragon": {
+    "thumb": "dragons/Tidal_Dragon.webp"
+  },
+  "Tidepool_Dragon": {
+    "thumb": "dragons/Tidepool_Dragon.webp",
+    "large": "dragons/Tidepool_Dragon_large.webp"
+  },
+  "Tien_Dragon": {
+    "thumb": "dragons/Tien_Dragon.webp",
+    "large": "dragons/Tien_Dragon_large.webp"
+  },
+  "Tinsel_Dragon": {
+    "thumb": "dragons/Tinsel_Dragon.webp"
+  },
+  "Toboggan_Dragon": {
+    "thumb": "dragons/Toboggan_Dragon.webp",
+    "large": "dragons/Toboggan_Dragon_large.webp"
+  },
+  "Toco_Dragon": {
+    "thumb": "dragons/Toco_Dragon.webp"
+  },
+  "Topaz_Dragon": {
+    "thumb": "dragons/Topaz_Dragon.webp"
+  },
+  "Torment_Dragon": {
+    "thumb": "dragons/Torment_Dragon.webp",
+    "large": "dragons/Torment_Dragon_large.webp"
+  },
+  "Totem_Dragon": {
+    "thumb": "dragons/Totem_Dragon.webp",
+    "large": "dragons/Totem_Dragon_large.webp"
+  },
+  "Tourmaline_Dragon": {
+    "thumb": "dragons/Tourmaline_Dragon.webp"
+  },
+  "Tranquil_Dragon": {
+    "thumb": "dragons/Tranquil_Dragon.webp"
+  },
+  "Trashure_Dragon": {
+    "thumb": "dragons/Trashure_Dragon.webp"
+  },
+  "Tree_Dragon": {
+    "thumb": "dragons/Tree_Dragon.webp",
+    "large": "dragons/Tree_Dragon_large.webp"
+  },
+  "Treebark_Dragon": {
+    "thumb": "dragons/Treebark_Dragon.webp"
+  },
+  "Trench_Dragon": {
+    "thumb": "dragons/Trench_Dragon.webp"
+  },
+  "Trepak_Dragon": {
+    "thumb": "dragons/Trepak_Dragon.webp"
+  },
+  "Triastra_Dragon": {
+    "thumb": "dragons/Triastra_Dragon.webp",
+    "large": "dragons/Triastra_Dragon_large.webp"
+  },
+  "Trick_Dragon": {
+    "thumb": "dragons/Trick_Dragon.webp",
+    "large": "dragons/Trick_Dragon_large.webp"
+  },
+  "Trilobite_Dragon": {
+    "thumb": "dragons/Trilobite_Dragon.webp"
+  },
+  "Trimera_Dragon": {
+    "thumb": "dragons/Trimera_Dragon.webp",
+    "large": "dragons/Trimera_Dragon_large.webp"
+  },
+  "Trinket_Dragon": {
+    "thumb": "dragons/Trinket_Dragon.webp"
+  },
+  "Triple_Leap_Year_Dragon": {
+    "thumb": "dragons/Triple_Leap_Year_Dragon.webp"
+  },
+  "Triple_Rainbow_Dragon": {
+    "thumb": "dragons/Triple_Rainbow_Dragon.webp",
+    "large": "dragons/Triple_Rainbow_Dragon_large.webp"
+  },
+  "Trove_Dragon": {
+    "thumb": "dragons/Trove_Dragon.webp"
+  },
+  "Tulip_Dragon": {
+    "thumb": "dragons/Tulip_Dragon.webp"
+  },
+  "Tulong_Dragon": {
+    "thumb": "dragons/Tulong_Dragon.webp",
+    "large": "dragons/Tulong_Dragon_large.webp"
+  },
+  "Tumble_Dragon": {
+    "thumb": "dragons/Tumble_Dragon.webp",
+    "large": "dragons/Tumble_Dragon_large.webp"
+  },
+  "Tumblethorn_Dragon": {
+    "thumb": "dragons/Tumblethorn_Dragon.webp"
+  },
+  "Turquoise_Dragon": {
+    "thumb": "dragons/Turquoise_Dragon.webp"
+  },
+  "Tusk_Dragon": {
+    "thumb": "dragons/Tusk_Dragon.webp",
+    "large": "dragons/Tusk_Dragon_large.webp"
+  },
+  "Tutan_Dragon": {
+    "thumb": "dragons/Tutan_Dragon.webp"
+  },
+  "Twinkle_Dragon": {
+    "thumb": "dragons/Twinkle_Dragon.webp"
+  },
+  "Umbra_Dragon": {
+    "thumb": "dragons/Umbra_Dragon.webp"
+  },
+  "Undau_Dragon": {
+    "thumb": "dragons/Undau_Dragon.webp"
+  },
+  "Valeodon_Dragon": {
+    "thumb": "dragons/Valeodon_Dragon.webp"
+  },
+  "Valor_Dragon": {
+    "thumb": "dragons/Valor_Dragon.webp"
+  },
+  "Vampir_Dragon": {
+    "thumb": "dragons/Vampir_Dragon.webp"
+  },
+  "Vanguard_Dragon": {
+    "thumb": "dragons/Vanguard_Dragon.webp"
+  },
+  "Vaul_Dragon": {
+    "thumb": "dragons/Vaul_Dragon.webp",
+    "large": "dragons/Vaul_Dragon_large.webp"
+  },
+  "Venator_Dragon": {
+    "thumb": "dragons/Venator_Dragon.webp"
+  },
+  "Venture_Dragon": {
+    "thumb": "dragons/Venture_Dragon.webp",
+    "large": "dragons/Venture_Dragon_large.webp"
+  },
+  "Verdigris_Dragon": {
+    "thumb": "dragons/Verdigris_Dragon.webp"
+  },
+  "Verglace_Dragon": {
+    "thumb": "dragons/Verglace_Dragon.webp",
+    "large": "dragons/Verglace_Dragon_large.webp"
+  },
+  "Vibe_Dragon": {
+    "thumb": "dragons/Vibe_Dragon.webp"
+  },
+  "Victory_Dragon": {
+    "thumb": "dragons/Victory_Dragon.webp"
+  },
+  "Vidalia_Dragon": {
+    "thumb": "dragons/Vidalia_Dragon.webp"
+  },
+  "Violetta_Dragon": {
+    "thumb": "dragons/Violetta_Dragon.webp"
+  },
+  "Vipera_Dragon": {
+    "thumb": "dragons/Vipera_Dragon.webp"
+  },
+  "Virgonian_Dragon": {
+    "thumb": "dragons/Virgonian_Dragon.webp",
+    "large": "dragons/Virgonian_Dragon_large.webp"
+  },
+  "Viridian_Dragon": {
+    "thumb": "dragons/Viridian_Dragon.webp"
+  },
+  "Vitrail_Dragon": {
+    "thumb": "dragons/Vitrail_Dragon.webp"
+  },
+  "Void_Dragon": {
+    "thumb": "dragons/Void_Dragon.webp"
+  },
+  "Volcano_Dragon": {
+    "thumb": "dragons/Volcano_Dragon.webp",
+    "large": "dragons/Volcano_Dragon_large.webp"
+  },
+  "Voltaic_Dragon": {
+    "thumb": "dragons/Voltaic_Dragon.webp"
+  },
+  "Vortex_Dragon": {
+    "thumb": "dragons/Vortex_Dragon.webp",
+    "large": "dragons/Vortex_Dragon_large.webp"
+  },
+  "Waapawaapa_Dragon": {
+    "thumb": "dragons/Waapawaapa_Dragon.webp"
+  },
+  "Watch_Dragon": {
+    "thumb": "dragons/Watch_Dragon.webp"
+  },
+  "Water_Dragon": {
+    "thumb": "dragons/Water_Dragon.webp"
+  },
+  "Water_Rift_Dragon": {
+    "thumb": "dragons/Water_Rift_Dragon.webp"
+  },
+  "Waterwalker_Dragon": {
+    "thumb": "dragons/Waterwalker_Dragon.webp"
+  },
+  "Wavelyte_Dragon": {
+    "thumb": "dragons/Wavelyte_Dragon.webp"
+  },
+  "Weaver_Dragon": {
+    "thumb": "dragons/Weaver_Dragon.webp"
+  },
+  "Wendigo_Dragon": {
+    "thumb": "dragons/Wendigo_Dragon.webp"
+  },
+  "Whimsical_Dragon": {
+    "thumb": "dragons/Whimsical_Dragon.webp"
+  },
+  "Whirlwind_Dragon": {
+    "thumb": "dragons/Whirlwind_Dragon.webp"
+  },
+  "Wick_Dragon": {
+    "thumb": "dragons/Wick_Dragon.webp"
+  },
+  "Wilderness_Dragon": {
+    "thumb": "dragons/Wilderness_Dragon.webp"
+  },
+  "Willow_Dragon": {
+    "thumb": "dragons/Willow_Dragon.webp"
+  },
+  "Wind_Dragon": {
+    "thumb": "dragons/Wind_Dragon.webp"
+  },
+  "Winter_Dragon": {
+    "thumb": "dragons/Winter_Dragon.webp"
+  },
+  "Wisp_Dragon": {
+    "thumb": "dragons/Wisp_Dragon.webp"
+  },
+  "Wolper_Dragon": {
+    "thumb": "dragons/Wolper_Dragon.webp"
+  },
+  "Woodvine_Dragon": {
+    "thumb": "dragons/Woodvine_Dragon.webp"
+  },
+  "Woolen_Dragon": {
+    "thumb": "dragons/Woolen_Dragon.webp"
+  },
+  "Woven_Dragon": {
+    "thumb": "dragons/Woven_Dragon.webp"
+  },
+  "Wraith_Dragon": {
+    "thumb": "dragons/Wraith_Dragon.webp"
+  },
+  "Wrath_Dragon": {
+    "thumb": "dragons/Wrath_Dragon.webp",
+    "large": "dragons/Wrath_Dragon_large.webp"
+  },
+  "Wyrmwood_Dragon": {
+    "thumb": "dragons/Wyrmwood_Dragon.webp",
+    "large": "dragons/Wyrmwood_Dragon_large.webp"
+  },
+  "Xanthium_Dragon": {
+    "thumb": "dragons/Xanthium_Dragon.webp"
+  },
+  "Yaga_Dragon": {
+    "thumb": "dragons/Yaga_Dragon.webp",
+    "large": "dragons/Yaga_Dragon_large.webp"
+  },
+  "Yanghis_Dragon": {
+    "thumb": "dragons/Yanghis_Dragon.webp"
+  },
+  "Yarr_Dragon": {
+    "thumb": "dragons/Yarr_Dragon.webp",
+    "large": "dragons/Yarr_Dragon_large.webp"
+  },
+  "Yeti_Dragon": {
+    "thumb": "dragons/Yeti_Dragon.webp"
+  },
+  "Yolkwing_Dragon": {
+    "thumb": "dragons/Yolkwing_Dragon.webp"
+  },
+  "Yule_Dragon": {
+    "thumb": "dragons/Yule_Dragon.webp",
+    "large": "dragons/Yule_Dragon_large.webp"
+  },
+  "Zaffer_Dragon": {
+    "thumb": "dragons/Zaffer_Dragon.webp"
+  },
+  "Zephyr_Dragon": {
+    "thumb": "dragons/Zephyr_Dragon.webp",
+    "large": "dragons/Zephyr_Dragon_large.webp"
+  },
+  "Zero_Dragon": {
+    "thumb": "dragons/Zero_Dragon.webp"
+  },
+  "Zilla_Dragon": {
+    "thumb": "dragons/Zilla_Dragon.webp"
+  },
+  "Zipzap_Dragon": {
+    "thumb": "dragons/Zipzap_Dragon.webp"
+  },
+  "Zombie_Dragon": {
+    "thumb": "dragons/Zombie_Dragon.webp",
+    "large": "dragons/Zombie_Dragon_large.webp"
+  },
+  "Zumi_Dragon": {
+    "thumb": "dragons/Zumi_Dragon.webp"
+  },
+  "Bahamut_Dragon": {
+    "thumb": "dragons/Bahamut_Dragon.webp",
+    "large": "dragons/Bahamut_Dragon_large.webp"
+  },
+  "Gaia_Dragon": {
+    "thumb": "dragons/Gaia_Dragon.webp",
+    "large": "dragons/Gaia_Dragon_large.webp"
+  },
+  "Kairos_Dragon": {
+    "thumb": "dragons/Kairos_Dragon.webp",
+    "large": "dragons/Kairos_Dragon_large.webp"
+  },
+  "Tiamat_Dragon": {
+    "thumb": "dragons/Tiamat_Dragon.webp",
+    "large": "dragons/Tiamat_Dragon_large.webp"
+  },
+  "Ts'aishen_Dragon": {
+    "thumb": "dragons/Ts'aishen_Dragon.webp",
+    "large": "dragons/Ts'aishen_Dragon_large.webp"
+  }
+}
