@@ -3346,5 +3346,8 @@
   "Ts'aishen_Dragon": {
     "thumb": "dragons/Ts'aishen_Dragon.webp",
     "large": "dragons/Ts'aishen_Dragon_large.webp"
+  },
+  "Jorm_Dragon": {
+    "thumb": "dragons/Jorm_Dragon.webp"
   }
 }
